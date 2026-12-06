@@ -1,0 +1,2087 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0f3d2e">
+<meta name="description" content="Sorteio de Amigo Secreto de Natal da Família Aureliano + Agregados">
+<!-- Impede que buscadores indexem os links secretos -->
+<meta name="robots" content="noindex, nofollow">
+<title>Amigo Secreto 2026 · Família Aureliano + Agregados</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎁</text></svg>">
+
+<!-- Fontes do Google: títulos natalinos + texto legível -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Inter:wght@400;500;600;700&family=Mountains+of+Christmas:wght@700&display=swap" rel="stylesheet">
+
+<style>
+/* =========================================================
+   1. VARIÁVEIS DE COR E BASE
+   ========================================================= */
+:root {
+  --vermelho: #b3202a;
+  --vermelho-escuro: #8a1820;
+  --verde: #0f3d2e;
+  --verde-medio: #1d5c43;
+  --verde-claro: #2e7d5b;
+  --dourado: #d4a24c;
+  --dourado-claro: #f3d58a;
+  --creme: #fff8ec;
+  --creme-escuro: #f4e7cf;
+  --tinta: #2b1d14;
+  --tinta-suave: #5c4a3b;
+  --sombra: 0 6px 20px rgba(0, 0, 0, .18);
+  --raio: 18px;
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--tinta);
+  background:
+    radial-gradient(circle at 20% 0%, rgba(212, 162, 76, .18), transparent 45%),
+    radial-gradient(circle at 100% 30%, rgba(179, 32, 42, .25), transparent 40%),
+    linear-gradient(180deg, #0b2f23 0%, var(--verde) 40%, #0a2a1f 100%);
+  background-attachment: fixed;
+}
+
+/* Canvas da neve fica atrás de tudo e não captura cliques */
+#neve {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.container {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 16px 14px 40px;
+}
+
+h1, h2, h3 { font-family: "Fredoka", "Inter", sans-serif; line-height: 1.2; }
+
+a { color: var(--vermelho); }
+
+:focus-visible {
+  outline: 3px solid var(--dourado-claro);
+  outline-offset: 3px;
+  border-radius: 8px;
+}
+
+[hidden] { display: none !important; }
+
+.sr-only {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
+}
+
+/* =========================================================
+   2. CABEÇALHO
+   ========================================================= */
+.topo {
+  text-align: center;
+  color: var(--creme);
+  padding: 24px 8px 18px;
+}
+
+.selo-ano {
+  display: inline-block;
+  background: var(--vermelho);
+  color: #fff;
+  font-family: "Fredoka", sans-serif;
+  font-weight: 600;
+  letter-spacing: .5px;
+  padding: 4px 14px;
+  border-radius: 999px;
+  border: 2px solid var(--dourado);
+  font-size: .9rem;
+  box-shadow: var(--sombra);
+}
+
+.topo h1 {
+  font-family: "Mountains of Christmas", "Fredoka", cursive;
+  font-size: clamp(2.1rem, 9vw, 3.4rem);
+  margin: 10px 0 6px;
+  color: var(--dourado-claro);
+  text-shadow: 0 3px 0 var(--vermelho-escuro), 0 6px 18px rgba(0, 0, 0, .45);
+}
+
+.slogan {
+  margin: 0 auto;
+  max-width: 34ch;
+  font-style: italic;
+  color: var(--creme-escuro);
+  font-size: 1.02rem;
+}
+
+.enfeites { font-size: 1.6rem; letter-spacing: 6px; margin-top: 6px; }
+
+/* =========================================================
+   3. CARTÕES / SEÇÕES
+   ========================================================= */
+.cartao {
+  background: var(--creme);
+  border-radius: var(--raio);
+  padding: 18px 16px;
+  margin: 16px 0;
+  box-shadow: var(--sombra);
+  border-top: 6px solid var(--vermelho);
+  position: relative;
+}
+
+.cartao.verde { border-top-color: var(--verde-claro); }
+.cartao.dourado { border-top-color: var(--dourado); }
+
+.cartao > h2 {
+  margin: 0 0 4px;
+  font-size: 1.35rem;
+  color: var(--verde);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Cards de humor (fofoca do dia / provocação oficial) */
+.cartao.fofoca { border-top-color: var(--dourado); background: linear-gradient(135deg, #fffaf0, #fff1d6); text-align: center; }
+.cartao.fofoca h2 { justify-content: center; }
+.texto-fofoca { font-family: "Fredoka", sans-serif; font-size: 1.15rem; font-weight: 500; margin: 6px 0 0; min-height: 3em; color: var(--tinta); }
+.texto-fofoca.trocar { animation: aparecer .4s ease-out; }
+@keyframes aparecer { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+
+.termometro { margin-top: 12px; text-align: left; }
+.termometro .barra > span { background: linear-gradient(90deg, var(--dourado), var(--vermelho)); transition: width 1.4s cubic-bezier(.2, .8, .3, 1); }
+.termometro p { margin: 6px 0 0; font-size: .95rem; }
+
+.dica { color: var(--tinta-suave); font-size: .92rem; margin: 2px 0 12px; }
+
+.aviso {
+  background: #fff1d6;
+  border: 1px solid var(--dourado);
+  border-left: 6px solid var(--dourado);
+  border-radius: 12px;
+  padding: 10px 12px;
+  font-size: .92rem;
+  color: var(--tinta);
+  margin: 10px 0;
+}
+
+.aviso.vermelho { background: #fde8e8; border-color: var(--vermelho); }
+
+/* =========================================================
+   4. FORMULÁRIOS
+   ========================================================= */
+label { display: block; font-weight: 600; font-size: .92rem; margin-bottom: 4px; color: var(--verde); }
+
+input, textarea, select {
+  width: 100%;
+  font: inherit;
+  font-size: 16px; /* 16px evita o zoom automático no iPhone */
+  color: var(--tinta);
+  background: #fff;
+  border: 2px solid var(--creme-escuro);
+  border-radius: 12px;
+  padding: 12px;
+  min-height: 48px;
+  transition: border-color .2s;
+}
+
+input:focus, textarea:focus, select:focus { border-color: var(--verde-claro); outline: none; box-shadow: 0 0 0 3px rgba(46, 125, 91, .2); }
+
+textarea { min-height: 120px; resize: vertical; }
+
+.campo { margin-bottom: 12px; }
+
+.grade-2 { display: grid; grid-template-columns: 1fr; gap: 0 12px; }
+
+@media (min-width: 560px) {
+  .grade-2 { grid-template-columns: 1fr 1fr; }
+}
+
+.erro-campo { color: var(--vermelho); font-size: .88rem; min-height: 1.2em; margin: 4px 0 0; font-weight: 500; }
+
+details.expansivel {
+  border: 2px dashed var(--creme-escuro);
+  border-radius: 14px;
+  padding: 4px 12px;
+  margin-top: 12px;
+}
+
+details.expansivel > summary {
+  cursor: pointer;
+  font-weight: 600;
+  color: var(--verde);
+  padding: 10px 0;
+  min-height: 44px;
+  list-style-position: inside;
+}
+
+details.expansivel[open] { padding-bottom: 12px; }
+
+/* =========================================================
+   5. BOTÕES (grandes, bons para o toque)
+   ========================================================= */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 48px;
+  padding: 10px 18px;
+  border: 0;
+  border-radius: 14px;
+  font: 600 1rem "Inter", sans-serif;
+  color: #fff;
+  background: var(--vermelho);
+  cursor: pointer;
+  text-decoration: none;
+  box-shadow: 0 3px 0 var(--vermelho-escuro);
+  transition: transform .1s, filter .2s, box-shadow .1s;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.btn:hover { filter: brightness(1.08); }
+.btn:active { transform: translateY(2px); box-shadow: 0 1px 0 var(--vermelho-escuro); }
+.btn:disabled { opacity: .5; cursor: not-allowed; filter: grayscale(.4); }
+
+.btn.verde { background: var(--verde-medio); box-shadow: 0 3px 0 var(--verde); }
+.btn.dourado { background: var(--dourado); color: var(--tinta); box-shadow: 0 3px 0 #a87b2c; }
+.btn.whats { background: #1f9e55; box-shadow: 0 3px 0 #13703a; }
+.btn.sec { background: #fff; color: var(--verde); border: 2px solid var(--creme-escuro); box-shadow: none; }
+.btn.sec:hover { border-color: var(--verde-claro); }
+.btn.grande { width: 100%; font-size: 1.2rem; min-height: 60px; font-family: "Fredoka", sans-serif; }
+.btn.bloco { width: 100%; }
+
+.btn-icone {
+  width: 44px; height: 44px; min-width: 44px;
+  display: inline-grid; place-items: center;
+  border-radius: 12px; border: 2px solid var(--creme-escuro);
+  background: #fff; cursor: pointer; font-size: 1.1rem;
+}
+.btn-icone:hover { border-color: var(--verde-claro); }
+
+.btn-discreto {
+  background: none; border: 0; color: var(--tinta-suave);
+  text-decoration: underline; cursor: pointer; font: inherit; font-size: .88rem;
+  padding: 12px 8px; min-height: 44px;
+}
+
+.linha-botoes { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 8px; }
+.linha-botoes > .btn { flex: 1 1 180px; }
+
+/* =========================================================
+   6. LISTA DE PARTICIPANTES
+   ========================================================= */
+.cabecalho-lista { display: flex; justify-content: space-between; align-items: center; margin-top: 16px; }
+.contador { font-family: "Fredoka", sans-serif; color: var(--verde); font-weight: 600; }
+
+.lista-pessoas { list-style: none; padding: 0; margin: 8px 0 0; display: grid; gap: 8px; }
+
+.pessoa {
+  display: flex; align-items: center; gap: 10px;
+  background: #fff; border-radius: 14px; padding: 8px 10px;
+  border: 1px solid var(--creme-escuro);
+}
+
+.avatar {
+  width: 40px; height: 40px; min-width: 40px; border-radius: 50%;
+  display: grid; place-items: center;
+  background: var(--verde-medio); color: var(--creme);
+  font-family: "Fredoka", sans-serif; font-weight: 700;
+}
+.pessoa:nth-child(3n+2) .avatar { background: var(--vermelho); }
+.pessoa:nth-child(3n) .avatar { background: var(--dourado); color: var(--tinta); }
+
+.pessoa .info { flex: 1; min-width: 0; }
+.pessoa .info strong { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.pessoa .info small { color: var(--tinta-suave); }
+.pessoa .acoes { display: flex; gap: 6px; }
+
+.vazio { text-align: center; color: var(--tinta-suave); padding: 18px 8px; border: 2px dashed var(--creme-escuro); border-radius: 14px; }
+
+.lista-restricoes { list-style: none; padding: 0; margin: 10px 0 0; display: grid; gap: 6px; }
+.lista-restricoes li { display: flex; align-items: center; justify-content: space-between; gap: 8px; background: #fff; border-radius: 12px; padding: 6px 6px 6px 12px; border: 1px solid var(--creme-escuro); }
+
+/* =========================================================
+   7. RESULTADO DO SORTEIO E CARDS DE ENVIO
+   ========================================================= */
+.concluido { text-align: center; }
+.concluido h2 { justify-content: center; font-size: 1.7rem; color: var(--vermelho); }
+
+.data-sorteio {
+  display: inline-block; margin: 6px 0 2px; padding: 4px 12px;
+  background: #fff; border: 1px solid var(--creme-escuro); border-radius: 999px;
+  font-size: .9rem; font-weight: 600; color: var(--verde);
+}
+
+.progresso { margin: 14px 0 6px; }
+.progresso-texto { font-weight: 700; color: var(--verde); text-align: center; font-family: "Fredoka", sans-serif; font-size: 1.1rem; }
+.barra { height: 14px; background: var(--creme-escuro); border-radius: 999px; overflow: hidden; margin-top: 6px; }
+.barra > span { display: block; height: 100%; width: 0; background: linear-gradient(90deg, var(--verde-claro), var(--dourado)); transition: width .4s; }
+
+.lista-cards { display: grid; gap: 12px; margin-top: 14px; }
+
+.card-envio {
+  background: #fff; border-radius: 16px; padding: 14px;
+  border: 2px solid var(--creme-escuro);
+  transition: border-color .3s, box-shadow .3s, transform .3s;
+}
+.card-envio.enviado { border-color: #9fd3b4; background: #f3fbf6; }
+.card-envio.proximo {
+  border-color: var(--dourado);
+  box-shadow: 0 0 0 4px rgba(212, 162, 76, .35), var(--sombra);
+  transform: scale(1.01);
+}
+
+.card-topo { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
+.card-topo h3 { margin: 0; font-size: 1.15rem; color: var(--verde); }
+.card-topo small { color: var(--tinta-suave); }
+
+.etiqueta { font-size: .8rem; font-weight: 700; padding: 4px 10px; border-radius: 999px; white-space: nowrap; }
+.etiqueta.ok { background: #d8f0e1; color: #155d36; }
+.etiqueta.pendente { background: var(--creme-escuro); color: var(--tinta-suave); }
+.etiqueta.vez { background: var(--dourado-claro); color: var(--tinta); }
+
+.previa {
+  white-space: pre-wrap; word-break: break-word;
+  font: .85rem/1.45 "Inter", sans-serif;
+  background: #e7f6dc; /* lembra o balão do WhatsApp */
+  border-radius: 12px 12px 12px 2px;
+  padding: 10px 12px; margin: 10px 0;
+  max-height: 150px; overflow: auto;
+  border: 1px solid #cfe8bd;
+}
+
+.card-botoes { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.card-botoes .btn { font-size: .92rem; padding: 10px; }
+.card-botoes .largo { grid-column: 1 / -1; }
+
+/* Na prévia, o link fica escondido para o organizador não abrir sem querer */
+.link-oculto { display: inline-block; background: #fff; border: 1px dashed var(--verde-claro); border-radius: 8px; padding: 0 8px; color: var(--verde); font-weight: 600; }
+
+.btn-marcar[aria-pressed="true"] { background: #d8f0e1; color: #155d36; border-color: #9fd3b4; }
+
+.spoiler { margin-top: 18px; text-align: center; }
+.lista-spoiler { text-align: left; list-style: none; padding: 0; display: grid; gap: 6px; }
+.lista-spoiler li { background: #fff; border-radius: 10px; padding: 8px 12px; border: 1px solid var(--creme-escuro); }
+
+/* Barra flutuante do envio em sequência */
+.barra-proximo {
+  position: fixed; left: 50%; bottom: max(14px, env(safe-area-inset-bottom));
+  transform: translateX(-50%);
+  width: calc(100% - 24px); max-width: 560px;
+  background: var(--verde); color: var(--creme);
+  border: 2px solid var(--dourado);
+  border-radius: 18px; padding: 12px; z-index: 50;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, .4);
+  animation: subir .35s ease-out;
+}
+.barra-proximo p { margin: 0 0 8px; text-align: center; font-weight: 500; }
+.barra-proximo .linha-botoes { margin: 0; }
+@keyframes subir { from { transform: translate(-50%, 120%); } to { transform: translate(-50%, 0); } }
+
+/* =========================================================
+   8. ANIMAÇÃO DO SORTEIO
+   ========================================================= */
+.sorteando {
+  position: fixed; inset: 0; z-index: 100;
+  background: rgba(10, 42, 31, .92);
+  display: grid; place-content: center; text-align: center;
+  color: var(--creme); padding: 20px;
+}
+.presentes-girando { font-size: 3.2rem; display: flex; gap: 10px; justify-content: center; }
+.presentes-girando span { display: inline-block; animation: girar 1s ease-in-out infinite; }
+.presentes-girando span:nth-child(2) { animation-delay: .1s; }
+.presentes-girando span:nth-child(3) { animation-delay: .2s; }
+.presentes-girando span:nth-child(4) { animation-delay: .3s; }
+.presentes-girando span:nth-child(5) { animation-delay: .4s; }
+.sorteando p { font-family: "Fredoka", sans-serif; font-size: 1.3rem; margin-top: 18px; }
+
+@keyframes girar {
+  0% { transform: translateY(0) rotate(0); }
+  40% { transform: translateY(-26px) rotate(180deg); }
+  80%, 100% { transform: translateY(0) rotate(360deg); }
+}
+
+/* Confete */
+.camada-confete { position: fixed; inset: 0; pointer-events: none; z-index: 150; overflow: hidden; }
+.camada-confete span {
+  position: absolute; top: -20px; left: var(--x);
+  width: 9px; height: 15px; background: var(--c); border-radius: 2px;
+  animation: confete var(--d) linear var(--atraso) forwards;
+}
+@keyframes confete {
+  from { transform: translate(0, 0) rotate(0); }
+  to { transform: translate(var(--dx), 110vh) rotate(var(--r)); }
+}
+
+/* =========================================================
+   9. TELA DE REVELAÇÃO (link secreto)
+   ========================================================= */
+.revelacao { text-align: center; color: var(--creme); }
+.revelacao .cartao { text-align: left; color: var(--tinta); }
+
+.revelacao h1.ola { font-size: clamp(1.9rem, 8vw, 2.6rem); color: var(--dourado-claro); margin: 18px 0 6px; }
+.revelacao .instrucao { font-size: 1.1rem; margin: 0 0 12px; }
+
+.presente {
+  position: relative; width: 200px; height: 200px; margin: 10px auto;
+  background: none; border: 0; cursor: pointer; display: block;
+  animation: balancar 2.4s ease-in-out infinite;
+  -webkit-tap-highlight-color: transparent;
+}
+.presente .caixa {
+  position: absolute; left: 20px; bottom: 0; width: 160px; height: 118px;
+  background: linear-gradient(135deg, #c92a35, var(--vermelho-escuro));
+  border-radius: 10px; box-shadow: 0 10px 25px rgba(0, 0, 0, .4);
+}
+.presente .caixa::before {
+  content: ""; position: absolute; left: 68px; top: 0; width: 24px; height: 100%;
+  background: linear-gradient(90deg, #e3b65d, var(--dourado), #b8862f);
+}
+.presente .tampa {
+  position: absolute; left: 10px; top: 46px; width: 180px; height: 40px;
+  background: linear-gradient(135deg, #db3540, #a51d27);
+  border-radius: 10px; box-shadow: 0 4px 8px rgba(0, 0, 0, .3);
+  transition: transform .9s cubic-bezier(.3, 1.4, .5, 1), opacity .9s;
+  z-index: 2;
+}
+.presente .tampa::before {
+  content: ""; position: absolute; left: 78px; top: 0; width: 24px; height: 100%;
+  background: linear-gradient(90deg, #e3b65d, var(--dourado), #b8862f);
+}
+.presente .laco {
+  position: absolute; left: 50%; top: -46px; transform: translateX(-50%);
+  font-size: 3.4rem; line-height: 1;
+}
+.presente.aberto { animation: none; cursor: default; }
+.presente.aberto .tampa { transform: translate(40px, -170px) rotate(35deg); opacity: 0; }
+.presente.aberto .caixa { animation: tremer .4s ease-in-out 2; }
+
+@keyframes balancar { 0%, 100% { transform: rotate(-3deg); } 50% { transform: rotate(3deg) scale(1.03); } }
+@keyframes tremer { 0%, 100% { transform: translateX(0); } 25% { transform: translateX(-5px); } 75% { transform: translateX(5px); } }
+
+.resultado-amigo {
+  opacity: 0; transform: scale(.6);
+  transition: opacity .6s .5s, transform .6s .5s cubic-bezier(.3, 1.5, .5, 1);
+  background: var(--creme); color: var(--tinta);
+  border-radius: var(--raio); border: 4px solid var(--dourado);
+  padding: 18px; margin: -40px auto 10px; max-width: 420px; position: relative; z-index: 3;
+  box-shadow: var(--sombra);
+}
+.resultado-amigo.mostrar { opacity: 1; transform: scale(1); }
+.resultado-amigo .rotulo { margin: 0; color: var(--tinta-suave); font-weight: 600; }
+.resultado-amigo .nome-amigo {
+  font-family: "Mountains of Christmas", "Fredoka", cursive;
+  font-size: clamp(2.2rem, 11vw, 3.4rem); color: var(--vermelho); margin: 4px 0;
+  word-break: break-word;
+}
+.aviso-troca { margin: 10px 0 0; padding: 8px 10px; background: #fde8e8; border: 1px solid var(--vermelho); border-radius: 10px; font-size: .9rem; text-align: left; }
+.nome-amigo.escondido { filter: blur(14px); user-select: none; }
+
+.info-evento { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+.info-evento li { display: flex; gap: 10px; align-items: flex-start; background: #fff; border-radius: 12px; padding: 10px 12px; border: 1px solid var(--creme-escuro); }
+.info-evento li span:first-child { font-size: 1.3rem; }
+
+.regras { padding-left: 0; list-style: none; margin: 0; display: grid; gap: 8px; }
+.regras li { background: #fff; border-radius: 12px; padding: 10px 12px; border: 1px solid var(--creme-escuro); }
+
+/* =========================================================
+   10. MODAL, TOAST, RODAPÉ, BOTÃO DA NEVE
+   ========================================================= */
+.modal {
+  position: fixed; inset: 0; z-index: 300;
+  background: rgba(0, 0, 0, .55);
+  display: grid; place-items: center; padding: 16px;
+}
+.modal-caixa {
+  background: var(--creme); border-radius: var(--raio);
+  padding: 20px 18px; width: 100%; max-width: 440px;
+  border-top: 6px solid var(--vermelho); box-shadow: var(--sombra);
+  max-height: 90vh; overflow: auto;
+}
+.modal-caixa h2 { margin: 0 0 8px; color: var(--verde); }
+.modal-botoes { display: flex; gap: 10px; justify-content: flex-end; margin-top: 14px; flex-wrap: wrap; }
+.modal-botoes .btn { flex: 1 1 140px; }
+.modal-erro { color: var(--vermelho); font-weight: 600; min-height: 1.2em; margin: 6px 0 0; }
+
+.toast {
+  position: fixed; left: 50%; top: max(14px, env(safe-area-inset-top));
+  transform: translate(-50%, -150%);
+  background: var(--tinta); color: #fff; padding: 12px 18px; border-radius: 14px;
+  z-index: 400; max-width: calc(100% - 24px); text-align: center;
+  transition: transform .3s; box-shadow: var(--sombra); font-weight: 500;
+}
+.toast.visivel { transform: translate(-50%, 0); }
+
+.btn-neve {
+  position: fixed; right: 12px; top: 12px; z-index: 60;
+  width: 48px; height: 48px; border-radius: 50%;
+  border: 2px solid var(--dourado); background: rgba(15, 61, 46, .85);
+  color: #fff; font-size: 1.3rem; cursor: pointer; box-shadow: var(--sombra);
+}
+.btn-neve[aria-pressed="false"] { opacity: .6; }
+
+.rodape { text-align: center; color: var(--creme-escuro); font-size: .92rem; padding: 18px 8px 90px; position: relative; z-index: 1; }
+
+/* Respeita quem prefere menos movimento */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+}
+</style>
+</head>
+<body>
+
+<!-- Neve caindo ao fundo -->
+<canvas id="neve" aria-hidden="true"></canvas>
+<button type="button" class="btn-neve" id="btnNeve" aria-pressed="true" aria-label="Desligar a neve" title="Ligar/desligar a neve">❄️</button>
+
+<!-- =========================================================
+     ÁREA DO ORGANIZADOR
+     ========================================================= -->
+<div id="app" class="container">
+  <header class="topo">
+    <span class="selo-ano">🎄 Amigo Secreto 2026 🎄</span>
+    <h1>Família Aureliano + Agregados</h1>
+    <p class="slogan">"A família onde o que acontece hoje já virou fofoca no amanhã."</p>
+    <div class="enfeites" aria-hidden="true">🎁⭐🎅⭐🎁</div>
+  </header>
+
+  <main>
+    <div id="avisoArquivo" class="aviso vermelho" hidden>
+      ⚠️ Você abriu o site direto do computador. Para os links funcionarem no celular dos outros, faça o sorteio no site publicado (ex.: GitHub Pages).
+    </div>
+
+    <!-- FOFOCA DO DIA (piadas para o organizador) -->
+    <section class="cartao fofoca" aria-labelledby="tFofoca">
+      <h2 id="tFofoca"><span aria-hidden="true">🗞️</span> Fofoca do dia</h2>
+      <p class="texto-fofoca" id="textoFofoca" aria-live="polite"></p>
+      <button type="button" class="btn-discreto" id="btnOutraFofoca">🔄 Manda outra</button>
+    </section>
+
+    <!-- 1. DADOS DO EVENTO -->
+    <section class="cartao dourado" aria-labelledby="tEvento">
+      <h2 id="tEvento"><span aria-hidden="true">📅</span> Dados do evento</h2>
+      <p class="dica">Opcional. O que ficar em branco some da mensagem.</p>
+      <div class="grade-2">
+        <div class="campo">
+          <label for="evData">Data da revelação</label>
+          <input type="date" id="evData">
+        </div>
+        <div class="campo">
+          <label for="evHora">Horário</label>
+          <input type="time" id="evHora">
+        </div>
+        <div class="campo">
+          <label for="evLocal">Local</label>
+          <input type="text" id="evLocal" maxlength="80" placeholder="Ex.: Casa da Vó Aureliano" autocomplete="off">
+        </div>
+        <div class="campo">
+          <label for="evValor">Valor sugerido do presente</label>
+          <input type="text" id="evValor" maxlength="40" inputmode="decimal" placeholder="Ex.: 100 ou R$ 80 a R$ 120" autocomplete="off">
+        </div>
+      </div>
+      <!-- Endereço dos links: automático no site publicado. Este campo só aparece
+           quando o site é aberto direto do computador (para testes). -->
+      <p class="dica" id="urlAutomatica" hidden>🔗 Os links secretos vão usar automaticamente o endereço deste site: <strong id="urlAtual"></strong> ✅</p>
+      <details class="expansivel" id="blocoUrl" hidden open>
+        <summary>⚙️ Endereço do site (só para testes no computador)</summary>
+        <div class="campo">
+          <label for="evUrl">Endereço publicado do site</label>
+          <input type="url" id="evUrl" placeholder="https://seu-usuario.github.io/amigo-secreto/" autocomplete="off">
+          <p class="dica">Você abriu o site direto do computador. Cole aqui o endereço publicado para os links funcionarem nos celulares. No site publicado, isso é automático e este campo nem aparece.</p>
+        </div>
+      </details>
+    </section>
+
+    <!-- 2. PARTICIPANTES -->
+    <section class="cartao" aria-labelledby="tPart">
+      <h2 id="tPart"><span aria-hidden="true">👨‍👩‍👧‍👦</span> Participantes</h2>
+      <p class="dica">Mínimo de 3 pessoas. Os dados ficam salvos só neste navegador.</p>
+
+      <div id="avisoTravado" class="aviso" hidden>
+        🔒 O sorteio já foi feito, então a lista está travada. Para mudar alguém, use <strong>"Novo sorteio"</strong> lá embaixo.
+      </div>
+
+      <form id="formPessoa" novalidate>
+        <div class="grade-2">
+          <div class="campo">
+            <label for="inNome">Nome</label>
+            <input type="text" id="inNome" maxlength="40" placeholder="Ex.: Tia Cida" autocomplete="off" required>
+          </div>
+          <div class="campo">
+            <label for="inTel">WhatsApp (com DDD)</label>
+            <input type="tel" id="inTel" maxlength="20" placeholder="11 98765-4321" inputmode="tel" autocomplete="off" required>
+          </div>
+        </div>
+        <p class="erro-campo" id="erroPessoa" role="alert"></p>
+        <div class="linha-botoes">
+          <button type="submit" class="btn verde" id="btnAdicionar">➕ Adicionar</button>
+          <button type="button" class="btn sec" id="btnCancelarEdicao" hidden>Cancelar edição</button>
+        </div>
+      </form>
+
+
+      <div class="cabecalho-lista">
+        <h3 class="sr-only">Lista de participantes</h3>
+        <span class="contador" id="contador" aria-live="polite">0 participantes</span>
+      </div>
+      <ul class="lista-pessoas" id="listaPessoas"></ul>
+    </section>
+
+    <!-- 3. RESTRIÇÕES (opcional) -->
+    <section class="cartao verde" aria-labelledby="tRestr">
+      <h2 id="tRestr"><span aria-hidden="true">💑</span> Quem não pode se tirar</h2>
+      <p class="dica">Opcional. Ex.: casais. O sorteio tenta de novo sozinho até achar uma combinação válida.</p>
+      <div class="grade-2">
+        <div class="campo">
+          <label for="restrA">Pessoa 1</label>
+          <select id="restrA"></select>
+        </div>
+        <div class="campo">
+          <label for="restrB">Pessoa 2</label>
+          <select id="restrB"></select>
+        </div>
+      </div>
+      <p class="erro-campo" id="erroRestr" role="alert"></p>
+      <button type="button" class="btn sec bloco" id="btnAddRestr">🚫 Adicionar restrição</button>
+      <ul class="lista-restricoes" id="listaRestr"></ul>
+    </section>
+
+    <!-- 4. BOTÃO DE SORTEIO -->
+    <section class="cartao" id="secSortear" aria-labelledby="tSortear">
+      <h2 id="tSortear"><span aria-hidden="true">🎲</span> Sorteio</h2>
+      <p class="dica">Ninguém tira a si mesmo, e você (organizador) <strong>não</strong> vai ver quem tirou quem.</p>
+      <button type="button" class="btn grande" id="btnSortear">🎅 Sortear agora!</button>
+      <p class="erro-campo" id="erroSorteio" role="alert"></p>
+    </section>
+
+    <!-- 5. RESULTADO / ENVIOS -->
+    <section class="cartao dourado" id="secResultado" hidden aria-labelledby="tResultado">
+      <div class="concluido">
+        <h2 id="tResultado">Sorteio concluído! 🎁</h2>
+        <p class="data-sorteio" id="dataSorteio"></p>
+        <p class="dica" id="statusBackup"></p>
+        <p class="dica">Agora é só mandar para cada um o seu link secreto.</p>
+      </div>
+
+      <div class="progresso">
+        <div class="progresso-texto" id="progressoTexto" aria-live="polite">0 de 0 enviados</div>
+        <div class="barra" role="progressbar" aria-label="Progresso dos envios" aria-valuemin="0" id="barraProgresso"><span></span></div>
+      </div>
+
+      <div class="linha-botoes">
+        <button type="button" class="btn whats" id="btnSequencia">🚀 Enviar para todos em sequência</button>
+      </div>
+
+      <div class="aviso">
+        ℹ️ <strong>Por que não é 100% automático?</strong> O WhatsApp só permite envio automático pela API oficial do <em>WhatsApp Business</em> (paga). Aqui o site abre a conversa com a mensagem pronta e você só toca em <strong>Enviar</strong>.
+      </div>
+
+      <div class="lista-cards" id="listaCards"></div>
+
+      <div class="linha-botoes" style="margin-top:18px">
+        <button type="button" class="btn dourado" id="btnExportar">💾 Salvar backup</button>
+        <button type="button" class="btn sec" id="btnNovoSorteio">🔄 Novo sorteio</button>
+      </div>
+
+      <div class="spoiler">
+        <button type="button" class="btn-discreto" id="btnSpoiler">Ver resultado completo (estraga a surpresa!)</button>
+        <div id="areaSpoiler" hidden>
+          <ul class="lista-spoiler" id="listaSpoiler"></ul>
+          <button type="button" class="btn sec" id="btnEsconderSpoiler">🙈 Esconder de novo</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. BACKUP -->
+    <section class="cartao verde" aria-labelledby="tBackup">
+      <h2 id="tBackup"><span aria-hidden="true">♻️</span> Restaurar backup</h2>
+      <p class="dica">Abra o arquivo de backup para reenviar a mensagem de quem perdeu — sem ver o resultado.</p>
+      <label class="btn sec bloco" for="inBackup" style="color:var(--verde)">📂 Escolher arquivo de backup</label>
+      <input type="file" id="inBackup" accept="application/json,.json" class="sr-only">
+    </section>
+  </main>
+</div>
+
+<!-- =========================================================
+     TELA DO LINK SECRETO (revelação)
+     ========================================================= -->
+<div id="telaRevelacao" class="container revelacao" hidden>
+  <header class="topo" style="padding-bottom:0">
+    <span class="selo-ano">🎄 Amigo Secreto 2026 🎄</span>
+    <p class="slogan" style="margin-top:8px"><strong>Família Aureliano + Agregados</strong></p>
+  </header>
+
+  <div id="revelacaoOk">
+    <h1 class="ola" id="revOla">Olá! 🎅</h1>
+    <p class="instrucao" id="revInstrucao">Toque para descobrir quem você tirou</p>
+
+    <button type="button" class="presente" id="btnPresente" aria-label="Abrir o presente e descobrir seu amigo secreto">
+      <span class="tampa"><span class="laco" aria-hidden="true">🎀</span></span>
+      <span class="caixa"></span>
+    </button>
+
+    <div class="resultado-amigo" id="resultadoAmigo" aria-live="polite" hidden>
+      <p class="rotulo">Seu amigo secreto é…</p>
+      <p class="nome-amigo" id="revAmigo"></p>
+      <p style="margin:0">🤫 Agora guarde segredo!</p>
+      <p class="aviso-troca">⚠️ <strong>Nem pense em trocar.</strong> O sorteio fica guardado: se rolar troca, a gente descobre e expõe na frente de todo mundo, só para assistir à confusão. 🍿</p>
+      <button type="button" class="btn-discreto" id="btnOcultarNome" aria-pressed="false">🙈 Esconder o nome (tem alguém olhando?)</button>
+    </div>
+
+    <!-- Provocação oficial + termômetro da fofoca (aparecem depois de abrir o presente) -->
+    <section class="cartao fofoca" id="revProvocacaoBox" hidden aria-labelledby="tRevProvocacao">
+      <h2 id="tRevProvocacao"><span aria-hidden="true">😈</span> Provocação oficial</h2>
+      <p class="texto-fofoca" id="revProvocacao" aria-live="polite"></p>
+      <button type="button" class="btn-discreto" id="btnOutraProvocacao">😈 Mais uma</button>
+      <div class="termometro">
+        <strong>🌡️ Termômetro da fofoca</strong>
+        <p id="revTermometroTexto">Chance de você contar para alguém antes da revelação: …</p>
+        <div class="barra" role="progressbar" aria-label="Chance de você contar o segredo" aria-valuemin="0" aria-valuemax="100" id="revTermometro"><span></span></div>
+        <p id="revTermometroComentario"></p>
+      </div>
+    </section>
+
+    <section class="cartao dourado" id="revEventoBox" aria-labelledby="tRevEvento">
+      <h2 id="tRevEvento"><span aria-hidden="true">📅</span> O evento</h2>
+      <ul class="info-evento" id="revEvento"></ul>
+    </section>
+
+    <section class="cartao" aria-labelledby="tRevRegras">
+      <h2 id="tRevRegras"><span aria-hidden="true">📜</span> Regras</h2>
+      <ol class="regras" id="revRegras"></ol>
+    </section>
+  </div>
+
+  <div id="revelacaoErro" class="cartao" hidden>
+    <h2>😕 Link inválido ou incompleto</h2>
+    <p>Parece que o link foi cortado ao copiar. Peça para o organizador reenviar o seu link secreto.</p>
+  </div>
+</div>
+
+<footer class="rodape">Feito na esperança ingênua de que, desta vez, o sorteio de Natal não acabe em confusão. 🙃</footer>
+
+<!-- Animação durante o sorteio -->
+<div id="sorteando" class="sorteando" hidden role="status" aria-live="assertive">
+  <div class="presentes-girando" aria-hidden="true"><span>🎁</span><span>🎄</span><span>🎁</span><span>⭐</span><span>🎁</span></div>
+  <p id="fraseSorteando">Misturando os nomes no saco do Papai Noel…</p>
+</div>
+
+<!-- Barra do envio em sequência -->
+<div id="barraProximo" class="barra-proximo" hidden role="status" aria-live="polite">
+  <p id="barraTexto"></p>
+  <div class="linha-botoes">
+    <button type="button" class="btn whats" id="btnProximo">Próximo ➡️</button>
+    <button type="button" class="btn sec" id="btnPausar">Pausar</button>
+  </div>
+</div>
+
+<!-- Modal genérico (confirmações e senhas) -->
+<div id="modal" class="modal" hidden role="dialog" aria-modal="true" aria-labelledby="modalTitulo">
+  <form class="modal-caixa" id="modalForm" novalidate>
+    <h2 id="modalTitulo"></h2>
+    <div id="modalCorpo"></div>
+    <p class="modal-erro" id="modalErro" role="alert"></p>
+    <div class="modal-botoes">
+      <button type="button" class="btn sec" id="modalCancelar">Cancelar</button>
+      <button type="submit" class="btn" id="modalOk">OK</button>
+    </div>
+  </form>
+</div>
+
+<!-- Avisos rápidos -->
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<script>
+'use strict';
+
+/* =========================================================
+   CONFIGURAÇÕES GERAIS
+   ========================================================= */
+const ANO = 2026;
+const NOME_FAMILIA = 'Família Aureliano + Agregados';
+const SLOGAN = 'A família onde o que acontece hoje já virou fofoca no amanhã.';
+const CHAVE_STORAGE = 'amigoSecretoAureliano2026';
+const CHAVE_NEVE = 'amigoSecretoAureliano2026:neve';
+// Chave da ofuscação do link. NÃO é criptografia forte: serve só para os
+// nomes não aparecerem legíveis no link.
+const CHAVE_OFUSCACAO = 'Aureliano+Agregados#Natal2026';
+const NUMEROS = ['1️⃣', '2️⃣', '3️⃣', '4️⃣', '5️⃣', '6️⃣', '7️⃣', '8️⃣', '9️⃣'];
+
+/* =========================================================
+   PIADAS E PROVOCAÇÕES DE FAMÍLIA (pesadas, mas sem baixaria) — edite à vontade
+   {nome} e {amigo} são trocados automaticamente
+   ========================================================= */
+const HUMOR = {
+  // Card "Fofoca do dia" na tela do organizador
+  fofocas: [
+    'Nesta família, o segredo do amigo secreto dura menos que o casamento do primo. ⏳',
+    'Agregados: lembrem que vocês estão em período de experiência. Presente ruim é justa causa. 📋',
+    'O cunhado que nunca devolveu o dinheiro emprestado vai dar presente. Já pode cobrar com juros. 💸',
+    'A sogra vai elogiar o presente. Depois vai comentar com todo mundo. Na sua frente, inclusive. 🙂',
+    'Ninguém fala de herança na ceia. Todo mundo pensa nela durante a ceia. 🏠',
+    'Todo ano alguém pergunta "e o namorado?". Este ano a resposta oficial é: "e o seu casamento, vai bem?" 💍',
+    'Filho preferido existe, sim. Este ano a vaga está aberta para quem der o melhor presente. 🏆',
+    'O primo que "está empreendendo" vai dar um presente comprado no cartão da mãe. 📈',
+    'Quem só aparece no Natal e em velório tem obrigação de caprichar. É o único compromisso do ano. ⚰️',
+    'Tem parente que só lembra que você existe quando precisa de dinheiro. Hoje ele vai ter que DAR algo. Saboreie. 😌',
+    'A briga de 2019 ainda não foi resolvida. Mas o presente tem que ser bom do mesmo jeito. 🥊',
+    'Ex-agregado não ganha presente. Agregado atual, fique esperto: essa vaga já foi de outra pessoa. 👀',
+    'A família perdoa tudo: dívida, sumiço, barraco no casamento. Presente de R$ 10, não. 🧾',
+    'Se alguém chorar na ceia, não foi emoção: foi o presente, a fatura do cartão ou o grupo da família. 😭',
+    'Nesta casa ninguém guarda mágoa. Guarda print. 📸',
+    'O tio que bebe desde o almoço vai jurar que comprou o presente. Confira a sacola antes da revelação. 🍺'
+  ],
+  // Frases que aparecem durante a animação do sorteio
+  sorteando: [
+    'Misturando os nomes com o mesmo carinho com que a família vai dividir a herança…',
+    'Escondendo os papeizinhos da tia fofoqueira…',
+    'Separando os parentes que não se falam desde 2019…',
+    'Garantindo que ninguém tire o próprio ex…',
+    'Conferindo que ninguém tirou a si mesmo (o egoísmo fica para a ceia)…'
+  ],
+  adicionou: [
+    '🎉 {nome} entrou! Já pode começar a falar mal pelas costas.',
+    '📋 {nome} na lista. Se for agregado(a), o período de experiência começou agora.',
+    '💸 {nome} entrou. Vai ter que gastar, mesmo devendo para metade da família.',
+    '😈 {nome} chegou. A família ganhou mais um alvo de fofoca.',
+    '🎁 {nome} confirmado(a). Desistir agora vira assunto até o próximo Natal.'
+  ],
+  removeu: [
+    '🗑️ {nome} saiu. Já tem gente comemorando na cozinha.',
+    '🗑️ {nome} removido(a). Igual ao convite do casamento da prima.',
+    '🗑️ {nome} saiu da lista. Do testamento, a gente vê depois.'
+  ],
+  listaVazia: 'Ninguém por aqui ainda… igual à cozinha na hora de lavar a louça. 🎄',
+  todosEnviados: '🎉 <strong>Todos enviados!</strong> Agora é cronometrar até o primeiro vazamento no grupo. 😂',
+  sorteioConcluido: '🎁 Sorteio concluído! Ninguém tirou a si mesmo. O egoísmo fica guardado para a ceia.',
+
+  // Frases embaixo do presente, antes de abrir
+  antesDeAbrir: [
+    'Se for a sogra, respire. Se for o cunhado, chore. 😬',
+    'Treine a cara de "que bom que tirei você". Vai precisar. 😐',
+    'Reze para não ser o parente que te deve dinheiro. 🙏',
+    'Se for quem você não fala desde 2019… boa sorte. 🥊',
+    'Coração preparado? Carteira preparada? Terapia em dia? 💳'
+  ],
+  // Resposta quando a pessoa diz "Não sou eu"
+  naoSouEu: [
+    'Fuçando o link dos outros? Agora sabemos de onde vêm as fofocas desta família. 👀 Este link é de {nome}.',
+    'Este link é de {nome}. Feche aí: xeretar é especialidade da tia, não sua. 🤐',
+    'Link de {nome}. Se você abrir, a família vai saber. A família sempre sabe. 😶'
+  ],
+  // Provocações depois de revelar o amigo secreto
+  provocacoes: [
+    'Se o presente de {amigo} for ruim, você vira o assunto da ceia até alguém se divorciar. 💔',
+    '{amigo} vai lembrar desse presente em todas as brigas de família dos próximos 10 anos. Capriche. 📅',
+    'Dar um presente de R$ 15 para {amigo} é um jeito elegante de sair do testamento. 📜',
+    'Se você é agregado(a) e tirou {amigo}, seu período de experiência depende disso. 📋',
+    'Presente ruim para {amigo} volta no amigo secreto do ano que vem. Reembalado. Para você. 🔁',
+    '{amigo} vai abrir na frente de todo mundo. A plateia é a família. Ou seja: sem piedade. 🎭',
+    'Se {amigo} é aquele parente que te deve dinheiro, o presente pode ser a nota promissória. 🧾',
+    'Não precisa amar {amigo}. Só precisa fingir por uma noite, igual a família faz todo ano. 🎄',
+    'O presente de {amigo} vai ser comparado com o dos outros. Em voz alta. Pela tia. 📢',
+    'Lembre: {amigo} sabe o que você fez no Natal de 2019. Não provoque. 👀',
+    'Esquecer o presente de {amigo} é motivo de deserdação nesta família. Já aconteceu. 😶',
+    'Se {amigo} não gostar, diga que tem nota fiscal. Mentir no Natal também é tradição. 🎅'
+  ],
+  // Comentários do "termômetro da fofoca", por faixa de porcentagem
+  termometro: [
+    [70, 'Discreto(a) para os padrões da família. O que não quer dizer muita coisa. 🤏'],
+    [85, 'Você vai contar para o seu par hoje. E seu par vai contar para a sogra amanhã. 👀'],
+    [95, 'Alerta vermelho! Você é o motivo de existir um grupo da família sem metade da família. 🚨'],
+    [100, 'Você vai contar. Você sempre conta. Foi assim no noivado, no chá de bebê e na gravidez da prima. 😂']
+  ]
+};
+
+const $ = (seletor, raiz = document) => raiz.querySelector(seletor);
+const reduzirMovimento = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+const esperar = ms => new Promise(r => setTimeout(r, ms));
+
+/* =========================================================
+   ESTADO + LOCALSTORAGE
+   ========================================================= */
+function estadoInicial() {
+  return {
+    participantes: [],            // [{ id, nome, telefone: '5511987654321' }]
+    evento: { data: '', hora: '', local: '', valor: '', url: '' },
+    restricoes: [],               // [{ a: id, b: id }] -> não podem se tirar
+    sorteio: null                 // { pares: [{de, para}], criadoEm, enviados: {id: true} }
+  };
+}
+
+function carregar() {
+  try {
+    const salvo = JSON.parse(localStorage.getItem(CHAVE_STORAGE));
+    if (salvo && Array.isArray(salvo.participantes)) {
+      const base = estadoInicial();
+      return { ...base, ...salvo, evento: { ...base.evento, ...(salvo.evento || {}) } };
+    }
+  } catch (e) { /* dados corrompidos: começa do zero */ }
+  return estadoInicial();
+}
+
+function salvar() {
+  try {
+    localStorage.setItem(CHAVE_STORAGE, JSON.stringify(estado));
+  } catch (e) {
+    toast('⚠️ Não consegui salvar no navegador (modo anônimo?).');
+  }
+}
+
+let estado = carregar();
+
+/* =========================================================
+   UTILITÁRIOS
+   ========================================================= */
+function gerarId() {
+  const b = new Uint8Array(8);
+  crypto.getRandomValues(b);
+  return Array.from(b, x => x.toString(16).padStart(2, '0')).join('');
+}
+
+// Escapa texto antes de colocar em HTML (evita quebrar a página com nomes estranhos)
+function escapar(texto) {
+  return String(texto).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+}
+
+// Normaliza para comparar nomes sem acento e sem diferença de maiúsculas
+function chaveNome(nome) {
+  return nome.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/\s+/g, ' ').trim();
+}
+
+// Escolhe uma frase aleatória da lista (sem repetir a última) e troca {nome}/{amigo}
+const ultimaFrase = new Map();
+function frase(lista, vars = {}) {
+  let i = inteiroAleatorio(lista.length);
+  if (lista.length > 1 && i === ultimaFrase.get(lista)) i = (i + 1) % lista.length;
+  ultimaFrase.set(lista, i);
+  return lista[i].replace(/\{(\w+)\}/g, (_, k) => vars[k] ?? '');
+}
+
+function toast(msg, ms = 2600) {
+  const t = $('#toast');
+  t.textContent = msg;
+  t.classList.add('visivel');
+  clearTimeout(toast._timer);
+  toast._timer = setTimeout(() => t.classList.remove('visivel'), ms);
+}
+
+async function copiarTexto(texto) {
+  try {
+    await navigator.clipboard.writeText(texto);
+    return true;
+  } catch (e) {
+    // Plano B para navegadores antigos / sem HTTPS
+    const ta = document.createElement('textarea');
+    ta.value = texto;
+    ta.setAttribute('readonly', '');
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    let ok = false;
+    try { ok = document.execCommand('copy'); } catch (e2) { ok = false; }
+    ta.remove();
+    return ok;
+  }
+}
+
+/* =========================================================
+   TELEFONE: validação e normalização (+55)
+   ========================================================= */
+// Recebe qualquer formato e devolve '55' + DDD + número, ou null se inválido
+function normalizarTelefone(bruto) {
+  let d = String(bruto).replace(/\D/g, '');
+  if (d.startsWith('55') && (d.length === 12 || d.length === 13)) d = d.slice(2); // já veio com 55
+  if (d.startsWith('0')) d = d.replace(/^0+/, '');                                // ex.: 011...
+  if (d.length !== 10 && d.length !== 11) return null;
+  if (d[0] === '0' || d[1] === '0') return null;                                   // DDDs vão de 11 a 99 e nunca terminam em 0
+  return '55' + d;
+}
+
+// '5511987654321' -> '+55 (11) 98765-4321'
+function formatarTelefone(tel) {
+  const d = tel.slice(2), ddd = d.slice(0, 2), n = d.slice(2);
+  const meio = n.length === 9 ? 5 : 4;
+  return `+55 (${ddd}) ${n.slice(0, meio)}-${n.slice(meio)}`;
+}
+
+// Valida um participante. ignorarId = id em edição (não conta como repetido)
+function validarParticipante(nomeBruto, telBruto, ignorarId = null, listaExtra = []) {
+  const nome = String(nomeBruto || '').replace(/\s+/g, ' ').trim();
+  if (!nome) return { erro: 'Digite o nome.' };
+  if (nome.length > 40) return { erro: 'Nome muito longo (máx. 40 letras).' };
+  const digitos = String(telBruto || '').replace(/\D/g, '');
+  if (!digitos) return { erro: 'Digite o WhatsApp com DDD.' };
+  const telefone = normalizarTelefone(telBruto);
+  if (!telefone) return { erro: 'Telefone inválido: use DDD + número (10 ou 11 dígitos). Ex.: 11 98765-4321' };
+
+  const todos = [...estado.participantes, ...listaExtra].filter(p => p.id !== ignorarId);
+  if (todos.some(p => chaveNome(p.nome) === chaveNome(nome))) return { erro: `Já existe alguém chamado "${nome}".` };
+  const dono = todos.find(p => p.telefone === telefone);
+  if (dono) return { erro: `Esse telefone já é de ${dono.nome}.` };
+  return { nome, telefone };
+}
+
+/* =========================================================
+   SORTEIO: crypto.getRandomValues + Fisher-Yates + ciclo único
+   ========================================================= */
+// Inteiro aleatório em [0, max) sem viés (rejeita valores que causariam viés no %)
+function inteiroAleatorio(max) {
+  const limite = Math.floor(0x100000000 / max) * max;
+  const buf = new Uint32Array(1);
+  let x;
+  do {
+    crypto.getRandomValues(buf);
+    x = buf[0];
+  } while (x >= limite);
+  return x % max;
+}
+
+// Embaralhamento Fisher-Yates (cópia, não altera a lista original)
+function embaralhar(lista) {
+  const a = lista.slice();
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = inteiroAleatorio(i + 1);
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+}
+
+// Ciclo único: A tira B, B tira C, ..., o último tira A.
+// Com 3+ pessoas, é impossível alguém tirar a si mesmo.
+function formarCiclo(ids) {
+  return ids.map((id, i) => ({ de: id, para: ids[(i + 1) % ids.length] }));
+}
+
+const chaveRestricao = (a, b) => [a, b].sort().join('|');
+
+// Sorteia respeitando as restrições; tenta de novo automaticamente se precisar
+function sortear(ids, restricoes = [], maxTentativas = 20000) {
+  if (ids.length < 3) throw new Error('São necessários pelo menos 3 participantes.');
+  const proibidos = new Set(restricoes.map(r => chaveRestricao(r.a, r.b)));
+  for (let t = 1; t <= maxTentativas; t++) {
+    const pares = formarCiclo(embaralhar(ids));
+    const valido = pares.every(p => p.de !== p.para && !proibidos.has(chaveRestricao(p.de, p.para)));
+    if (valido) return { pares, tentativas: t };
+  }
+  throw new Error('Não encontrei uma combinação que respeite todas as restrições. Tente remover alguma.');
+}
+
+/* =========================================================
+   TESTE NO CONSOLE: testarSorteio(10000)
+   Abra o console do navegador (F12) e digite: testarSorteio()
+   ========================================================= */
+function testarSorteio(quantidade = 10000, pessoas = 12) {
+  const ids = Array.from({ length: pessoas }, (_, i) => 'P' + (i + 1));
+  const restricoes = [{ a: 'P1', b: 'P2' }, { a: 'P3', b: 'P4' }, { a: 'P5', b: 'P6' }];
+  const proibidos = new Set(restricoes.map(r => chaveRestricao(r.a, r.b)));
+  let tirouASiMesmo = 0, estruturaInvalida = 0, restricaoVioladas = 0, cicloQuebrado = 0;
+  const frequencia = {}; // para quem o P12 deu presente (sem restrições) — deve ficar equilibrado
+  const inicio = performance.now();
+
+  for (let k = 0; k < quantidade; k++) {
+    const comRestricao = k % 2 === 1; // metade dos sorteios com restrições de casais
+    const { pares } = sortear(ids, comRestricao ? restricoes : []);
+
+    // 1) Todo mundo dá e recebe exatamente um presente
+    if (new Set(pares.map(p => p.de)).size !== pessoas || new Set(pares.map(p => p.para)).size !== pessoas) estruturaInvalida++;
+    // 2) Ninguém tira a si mesmo / 3) restrições respeitadas
+    for (const p of pares) {
+      if (p.de === p.para) tirouASiMesmo++;
+      if (comRestricao && proibidos.has(chaveRestricao(p.de, p.para))) restricaoVioladas++;
+    }
+    // 4) Ciclo único: seguindo a corrente, volta ao início só depois de passar por todos
+    const mapa = new Map(pares.map(p => [p.de, p.para]));
+    let atual = 'P1', passos = 0;
+    do { atual = mapa.get(atual); passos++; } while (atual !== 'P1' && passos <= pessoas);
+    if (passos !== pessoas) cicloQuebrado++;
+
+    if (!comRestricao) { const alvo = mapa.get('P12'); frequencia[alvo] = (frequencia[alvo] || 0) + 1; }
+  }
+
+  const tempo = (performance.now() - inicio).toFixed(0);
+  console.log(`🎄 Teste: ${quantidade.toLocaleString('pt-BR')} sorteios com ${pessoas} pessoas em ${tempo} ms`);
+  console.table({
+    'Tirou a si mesmo': tirouASiMesmo,
+    'Alguém sem dar/receber': estruturaInvalida,
+    'Restrição desrespeitada': restricaoVioladas,
+    'Ciclo quebrado': cicloQuebrado
+  });
+  console.log('📊 Para quem o P12 deu presente (sorteios sem restrição; deve ser parecido para todos):');
+  console.table(frequencia);
+  const ok = tirouASiMesmo + estruturaInvalida + restricaoVioladas + cicloQuebrado === 0;
+  console.log(ok ? '✅ PASSOU: ninguém nunca tirou a si mesmo e todas as regras foram respeitadas.' : '❌ FALHOU: veja a tabela acima.');
+  return ok;
+}
+window.testarSorteio = testarSorteio;
+
+/* =========================================================
+   LINK SECRETO: Base64 (URL-safe) + ofuscação XOR simples
+   ========================================================= */
+function bytesParaBase64Url(bytes) {
+  let bin = '';
+  bytes.forEach(b => { bin += String.fromCharCode(b); });
+  return btoa(bin).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+}
+
+function base64UrlParaBytes(txt) {
+  const b64 = txt.replace(/-/g, '+').replace(/_/g, '/');
+  const bin = atob(b64 + '='.repeat((4 - b64.length % 4) % 4));
+  return Uint8Array.from(bin, c => c.charCodeAt(0));
+}
+
+// Mistura cada byte com a chave e com um "tempero" (nonce), para os nomes não ficarem legíveis
+function ofuscar(objeto, nonce) {
+  const dados = new TextEncoder().encode(JSON.stringify(objeto));
+  const saida = new Uint8Array(dados.length + 1);
+  saida[0] = nonce & 255;
+  for (let i = 0; i < dados.length; i++) {
+    saida[i + 1] = dados[i] ^ CHAVE_OFUSCACAO.charCodeAt(i % CHAVE_OFUSCACAO.length) ^ ((saida[0] + i * 31) & 255);
+  }
+  return bytesParaBase64Url(saida);
+}
+
+function desofuscar(codigo) {
+  const bytes = base64UrlParaBytes(codigo);
+  const nonce = bytes[0];
+  const dados = new Uint8Array(bytes.length - 1);
+  for (let i = 0; i < dados.length; i++) {
+    dados[i] = bytes[i + 1] ^ CHAVE_OFUSCACAO.charCodeAt(i % CHAVE_OFUSCACAO.length) ^ ((nonce + i * 31) & 255);
+  }
+  return JSON.parse(new TextDecoder().decode(dados));
+}
+
+// Hash simples e estável (para o link de cada pessoa não mudar a cada tela)
+function hashSimples(texto) {
+  let h = 2166136261;
+  for (let i = 0; i < texto.length; i++) { h ^= texto.charCodeAt(i); h = Math.imul(h, 16777619); }
+  return h >>> 0;
+}
+
+// O site está aberto direto do computador (arquivo ou servidor de teste)?
+function abertoLocalmente() {
+  return location.protocol === 'file:' || ['localhost', '127.0.0.1', '[::1]'].includes(location.hostname);
+}
+
+// Endereço usado nos links secretos: no site publicado é SEMPRE o endereço atual
+// (automático); o campo manual só vale quando o site está aberto no computador.
+function enderecoBase() {
+  const manual = (estado.evento.url || '').trim();
+  if (abertoLocalmente() && manual) return manual.split('#')[0];
+  return (location.origin === 'null' ? location.href : location.origin + location.pathname).split('#')[0];
+}
+
+function gerarLink(nome, amigo) {
+  const ev = dadosEvento();
+  const pacote = { n: nome, a: amigo };
+  if (ev.data) pacote.d = ev.data;
+  if (ev.local) pacote.l = ev.local;
+  if (ev.valor) pacote.v = ev.valor;
+  const nonce = hashSimples(nome + (estado.sorteio ? estado.sorteio.criadoEm : ''));
+  return `${enderecoBase()}#r=${ofuscar(pacote, nonce)}`;
+}
+
+/* =========================================================
+   DADOS DO EVENTO FORMATADOS
+   ========================================================= */
+function formatarValor(v) {
+  const t = (v || '').trim();
+  if (/^\d+([.,]\d{1,2})?$/.test(t)) {
+    return Number(t.replace(',', '.')).toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });
+  }
+  return t;
+}
+
+function formatarData(data, hora) {
+  if (!data) return '';
+  const d = new Date(data + 'T12:00:00');
+  if (isNaN(d)) return '';
+  const dia = d.toLocaleDateString('pt-BR', { day: '2-digit', month: '2-digit', year: 'numeric' });
+  const semana = d.toLocaleDateString('pt-BR', { weekday: 'long' });
+  return `${dia} (${semana})` + (hora ? ` às ${hora}` : '');
+}
+
+function dadosEvento() {
+  const e = estado.evento;
+  return { data: formatarData(e.data, e.hora), local: (e.local || '').trim(), valor: formatarValor(e.valor) };
+}
+
+// Regras numeradas (sarcásticas, mas sérias!); linhas sem dados são removidas
+// e a numeração se ajusta. Usadas na mensagem do WhatsApp e na tela do link.
+function montarRegras(ev, paraWhatsApp) {
+  const b = t => paraWhatsApp ? `*${t}*` : t; // negrito só no WhatsApp
+  const regras = [
+    `${b('Segredo absoluto.')} Nem pro seu par, nem pra sua mãe, nem pro grupo da família. A gente sabe que vai doer. 🤐`,
+    `${b('O link é só seu.')} Encaminhar é spoiler e crime natalino. 🚫`,
+    `${b('Trocar de amigo secreto é proibido.')} O sorteio fica guardado: se rolar troca, a gente descobre e expõe na ceia só para assistir ao barraco. 🍿`
+  ];
+  if (ev.valor) regras.push(`Valor sugerido: ${b(ev.valor)}. Bem abaixo é pão-durismo; muito acima é só pra humilhar os outros. 💰`);
+  if (ev.data && ev.local) regras.push(`Revelação em ${b(ev.data)}, no(a) ${b(ev.local)}. "Tô chegando" há duas horas não conta. 📍`);
+  else if (ev.data) regras.push(`Revelação em ${b(ev.data)}. "Tô chegando" há duas horas não conta. 📍`);
+  else if (ev.local) regras.push(`Revelação no(a) ${b(ev.local)}. "Tô chegando" há duas horas não conta. 📍`);
+  regras.push(`Presente ${b('embrulhado')}. Sacola do mercado não é embrulho, é reciclagem. 🎁`);
+  regras.push(`Mande o ${b('cupom de troca')}. Não é desconfiança, é experiência. 🧾`);
+  regras.push(`${b('Não vale:')} Pix, "vale um abraço" e aquele presente que você ganhou ano passado. 💸`);
+  regras.push(`Ganhou algo estranho? ${b('Sorria e agradeça.')} Chorar, só em casa. 😁`);
+  return regras;
+}
+
+/* =========================================================
+   MENSAGEM DO WHATSAPP
+   ========================================================= */
+function montarMensagem(nome, link) {
+  const regras = montarRegras(dadosEvento(), true).map((r, i) => `${NUMEROS[i]} ${r}`).join('\n');
+  return [
+    `🎄✨ *AMIGO SECRETO ${ANO}* ✨🎄`,
+    `*${NOME_FAMILIA}*`,
+    `_"${SLOGAN}"_`,
+    '',
+    `Olá, *${nome}*! 🎅`,
+    'O sorteio foi feito e seu amigo secreto já está te esperando. 🎁',
+    '',
+    '👉 Descubra quem você tirou:',
+    link,
+    '',
+    '📜 *REGRAS (sim, precisa escrever)*',
+    regras,
+    '',
+    'Feliz Natal! E boa sorte guardando segredo nesta família. 🎄😂'
+  ].join('\n');
+}
+
+const linkWhatsApp = (telefone, msg) => `https://wa.me/${telefone}?text=${encodeURIComponent(msg)}`;
+
+/*
+ * ---------------------------------------------------------
+ * ENVIO 100% AUTOMÁTICO (FUTURO) — API oficial do WhatsApp Business (Cloud API, paga)
+ * ---------------------------------------------------------
+ * ATENÇÃO: o token da API NUNCA pode ficar neste arquivo, porque o site é público.
+ * Seria preciso um pequeno backend (ex.: função serverless da Netlify/Vercel) que
+ * guarde o token e faça a chamada. Além disso, a Meta exige um "template" de
+ * mensagem aprovado para iniciar conversas.
+ *
+ * async function sendViaApi(telefone, mensagem) {
+ *   const resposta = await fetch('/api/enviar-whatsapp', {   // sua função serverless
+ *     method: 'POST',
+ *     headers: { 'Content-Type': 'application/json' },
+ *     body: JSON.stringify({ to: telefone, text: mensagem })
+ *   });
+ *   if (!resposta.ok) throw new Error('Falha no envio pela API');
+ *   return resposta.json();
+ * }
+ *
+ * // Dentro da função serverless, a chamada à Meta seria algo como:
+ * // POST https://graph.facebook.com/v20.0/<PHONE_NUMBER_ID>/messages
+ * // Authorization: Bearer <TOKEN_SECRETO>
+ * // { "messaging_product": "whatsapp", "to": "5511987654321", "type": "text", "text": { "body": "..." } }
+ */
+
+/* =========================================================
+   RENDERIZAÇÃO: PARTICIPANTES
+   ========================================================= */
+let editandoId = null;
+
+function renderParticipantes() {
+  const lista = $('#listaPessoas');
+  const travado = !!estado.sorteio;
+  const n = estado.participantes.length;
+
+  $('#contador').textContent = `${n} participante${n === 1 ? '' : 's'}`;
+  $('#avisoTravado').hidden = !travado;
+  $('#formPessoa').querySelectorAll('input, button').forEach(el => { el.disabled = travado; });
+
+  if (!n) {
+    lista.innerHTML = `<li class="vazio">${HUMOR.listaVazia}</li>`;
+  } else {
+    lista.innerHTML = estado.participantes.map(p => `
+      <li class="pessoa">
+        <span class="avatar" aria-hidden="true">${escapar(p.nome.charAt(0).toUpperCase())}</span>
+        <div class="info">
+          <strong>${escapar(p.nome)}</strong>
+          <small>${formatarTelefone(p.telefone)}</small>
+        </div>
+        <div class="acoes">
+          <button type="button" class="btn-icone" data-acao="editar" data-id="${p.id}" aria-label="Editar ${escapar(p.nome)}" ${travado ? 'disabled' : ''}>✏️</button>
+          <button type="button" class="btn-icone" data-acao="remover" data-id="${p.id}" aria-label="Remover ${escapar(p.nome)}" ${travado ? 'disabled' : ''}>🗑️</button>
+        </div>
+      </li>`).join('');
+  }
+
+  // Botão de sorteio
+  const btn = $('#btnSortear');
+  btn.disabled = n < 3 || travado;
+  btn.textContent = travado ? '✅ Sorteio já realizado' : '🎅 Sortear agora!';
+  $('#erroSorteio').textContent = !travado && n < 3 ? `Faltam ${3 - n} participante(s) para sortear.` : '';
+}
+
+/* =========================================================
+   RENDERIZAÇÃO: RESTRIÇÕES
+   ========================================================= */
+function renderRestricoes() {
+  const travado = !!estado.sorteio;
+  const nomePorId = Object.fromEntries(estado.participantes.map(p => [p.id, p.nome]));
+  // Remove restrições de pessoas que não existem mais
+  estado.restricoes = estado.restricoes.filter(r => nomePorId[r.a] && nomePorId[r.b]);
+
+  const opcoes = '<option value="">Escolha…</option>' +
+    estado.participantes.map(p => `<option value="${p.id}">${escapar(p.nome)}</option>`).join('');
+  ['#restrA', '#restrB'].forEach(sel => {
+    const el = $(sel), atual = el.value;
+    el.innerHTML = opcoes;
+    el.value = nomePorId[atual] ? atual : '';
+    el.disabled = travado;
+  });
+  $('#btnAddRestr').disabled = travado || estado.participantes.length < 2;
+
+  $('#listaRestr').innerHTML = estado.restricoes.map((r, i) => `
+    <li>
+      <span>${escapar(nomePorId[r.a])} <span aria-label="não pode tirar">🚫</span> ${escapar(nomePorId[r.b])}</span>
+      <button type="button" class="btn-icone" data-indice="${i}" aria-label="Remover restrição entre ${escapar(nomePorId[r.a])} e ${escapar(nomePorId[r.b])}" ${travado ? 'disabled' : ''}>✖️</button>
+    </li>`).join('');
+}
+
+/* =========================================================
+   RENDERIZAÇÃO: RESULTADO E CARDS DE ENVIO
+   ========================================================= */
+let proximoDestacado = null; // id do participante destacado na fila
+
+function totalEnviados() {
+  return estado.sorteio ? estado.participantes.filter(p => estado.sorteio.enviados[p.id]).length : 0;
+}
+
+// Calcula, para cada participante, a mensagem pronta (sem expor o par na tela)
+function mensagensPorPessoa() {
+  const nomePorId = Object.fromEntries(estado.participantes.map(p => [p.id, p.nome]));
+  const amigoDe = Object.fromEntries(estado.sorteio.pares.map(par => [par.de, nomePorId[par.para]]));
+  return estado.participantes.map(p => {
+    const link = gerarLink(p.nome, amigoDe[p.id]);
+    return { ...p, link, mensagem: montarMensagem(p.nome, link) };
+  });
+}
+
+function renderResultado() {
+  const sec = $('#secResultado');
+  if (!estado.sorteio) { sec.hidden = true; return; }
+  sec.hidden = false;
+
+  // Data e hora em que o sorteio foi feito (fica salva no navegador e no backup)
+  const quando = new Date(estado.sorteio.criadoEm);
+  const bk = estado.sorteio.backupEm ? new Date(estado.sorteio.backupEm) : null;
+  $('#statusBackup').innerHTML = bk
+    ? `✅ Backup salvo em ${bk.toLocaleDateString('pt-BR')} às ${bk.toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit' })}`
+    : '⚠️ <strong>Backup ainda não salvo.</strong> Toque em "💾 Salvar backup" lá embaixo.';
+  $('#dataSorteio').textContent = isNaN(quando) ? '' :
+    `🗓️ Sorteio realizado em ${quando.toLocaleDateString('pt-BR')} às ${quando.toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit' })}`;
+
+  const total = estado.participantes.length;
+  const enviados = totalEnviados();
+  $('#progressoTexto').textContent = `${enviados} de ${total} enviados`;
+  const barra = $('#barraProgresso');
+  barra.setAttribute('aria-valuemax', total);
+  barra.setAttribute('aria-valuenow', enviados);
+  barra.firstElementChild.style.width = `${total ? (enviados / total) * 100 : 0}%`;
+
+  // Cards em ordem de cadastro (nunca na ordem do ciclo, para não "entregar" o sorteio)
+  $('#listaCards').innerHTML = mensagensPorPessoa().map(p => {
+    const enviado = !!estado.sorteio.enviados[p.id];
+    const ehProximo = p.id === proximoDestacado;
+    const etiqueta = enviado ? '<span class="etiqueta ok">✅ Enviado</span>'
+      : ehProximo ? '<span class="etiqueta vez">👉 É a vez</span>'
+      : '<span class="etiqueta pendente">Pendente</span>';
+    return `
+      <article class="card-envio ${enviado ? 'enviado' : ''} ${ehProximo ? 'proximo' : ''}" data-id="${p.id}">
+        <div class="card-topo">
+          <div><h3>${escapar(p.nome)}</h3><small>${formatarTelefone(p.telefone)}</small></div>
+          ${etiqueta}
+        </div>
+        <div class="previa" tabindex="0" aria-label="Prévia da mensagem para ${escapar(p.nome)}">${escapar(p.mensagem).replace(escapar(p.link), '<span class="link-oculto">🔒 link secreto (oculto)</span>')}</div>
+        <div class="card-botoes">
+          <button type="button" class="btn sec" data-acao="copiar">📋 Copiar mensagem</button>
+          <a class="btn whats" data-acao="whats" href="${escapar(linkWhatsApp(p.telefone, p.mensagem))}" target="_blank" rel="noopener">📲 Enviar no WhatsApp</a>
+          <button type="button" class="btn sec btn-marcar largo" data-acao="marcar" aria-pressed="${enviado}">${enviado ? '✅ Enviado' : '⬜ Marcar enviado'}</button>
+        </div>
+      </article>`;
+  }).join('');
+}
+
+function renderTudo() {
+  renderParticipantes();
+  renderRestricoes();
+  renderResultado();
+}
+
+/* =========================================================
+   AÇÕES: PARTICIPANTES
+   ========================================================= */
+function limparFormulario() {
+  editandoId = null;
+  $('#inNome').value = '';
+  $('#inTel').value = '';
+  $('#erroPessoa').textContent = '';
+  $('#btnAdicionar').textContent = '➕ Adicionar';
+  $('#btnCancelarEdicao').hidden = true;
+}
+
+$('#formPessoa').addEventListener('submit', e => {
+  e.preventDefault();
+  if (estado.sorteio) return;
+  const r = validarParticipante($('#inNome').value, $('#inTel').value, editandoId);
+  if (r.erro) { $('#erroPessoa').textContent = r.erro; return; }
+
+  if (editandoId) {
+    const p = estado.participantes.find(x => x.id === editandoId);
+    p.nome = r.nome; p.telefone = r.telefone;
+    toast(`✏️ ${r.nome} atualizado(a)`);
+  } else {
+    estado.participantes.push({ id: gerarId(), nome: r.nome, telefone: r.telefone });
+    toast(frase(HUMOR.adicionou, { nome: r.nome }));
+  }
+  salvar();
+  limparFormulario();
+  renderTudo();
+  $('#inNome').focus();
+});
+
+$('#btnCancelarEdicao').addEventListener('click', limparFormulario);
+
+$('#listaPessoas').addEventListener('click', async e => {
+  const btn = e.target.closest('button[data-acao]');
+  if (!btn || estado.sorteio) return;
+  const p = estado.participantes.find(x => x.id === btn.dataset.id);
+  if (!p) return;
+
+  if (btn.dataset.acao === 'editar') {
+    editandoId = p.id;
+    $('#inNome').value = p.nome;
+    $('#inTel').value = formatarTelefone(p.telefone).replace('+55 ', '');
+    $('#btnAdicionar').textContent = '💾 Salvar alteração';
+    $('#btnCancelarEdicao').hidden = false;
+    $('#erroPessoa').textContent = '';
+    $('#inNome').focus();
+    $('#formPessoa').scrollIntoView({ behavior: 'smooth', block: 'center' });
+  } else if (btn.dataset.acao === 'remover') {
+    if (!await confirmar('Remover participante?', `Tirar <strong>${escapar(p.nome)}</strong> da lista?`, { ok: 'Remover' })) return;
+    estado.participantes = estado.participantes.filter(x => x.id !== p.id);
+    if (editandoId === p.id) limparFormulario();
+    salvar();
+    renderTudo();
+    toast(frase(HUMOR.removeu, { nome: p.nome }), 3200);
+  }
+});
+
+/* =========================================================
+   AÇÕES: RESTRIÇÕES
+   ========================================================= */
+$('#btnAddRestr').addEventListener('click', () => {
+  const a = $('#restrA').value, b = $('#restrB').value, erro = $('#erroRestr');
+  if (!a || !b) { erro.textContent = 'Escolha as duas pessoas.'; return; }
+  if (a === b) { erro.textContent = 'Escolha duas pessoas diferentes.'; return; }
+  if (estado.restricoes.some(r => chaveRestricao(r.a, r.b) === chaveRestricao(a, b))) { erro.textContent = 'Essa restrição já existe.'; return; }
+  erro.textContent = '';
+  estado.restricoes.push({ a, b });
+  salvar();
+  renderRestricoes();
+  toast('🚫 Restrição adicionada');
+});
+
+$('#listaRestr').addEventListener('click', e => {
+  const btn = e.target.closest('button[data-indice]');
+  if (!btn || estado.sorteio) return;
+  estado.restricoes.splice(Number(btn.dataset.indice), 1);
+  salvar();
+  renderRestricoes();
+});
+
+/* =========================================================
+   AÇÕES: DADOS DO EVENTO (salvam enquanto digita)
+   ========================================================= */
+const camposEvento = { evData: 'data', evHora: 'hora', evLocal: 'local', evValor: 'valor', evUrl: 'url' };
+Object.entries(camposEvento).forEach(([idCampo, chave]) => {
+  const el = document.getElementById(idCampo);
+  el.value = estado.evento[chave] || '';
+  el.addEventListener('input', () => {
+    estado.evento[chave] = el.value;
+    salvar();
+    clearTimeout(el._t);
+    el._t = setTimeout(renderResultado, 300); // atualiza as mensagens
+  });
+});
+
+/* =========================================================
+   AÇÃO: SORTEAR
+   ========================================================= */
+$('#btnSortear').addEventListener('click', async () => {
+  if (estado.sorteio) return;
+  const ids = estado.participantes.map(p => p.id);
+  if (ids.length < 3) { $('#erroSorteio').textContent = 'São necessários pelo menos 3 participantes.'; return; }
+
+  let resultado;
+  try {
+    resultado = sortear(ids, estado.restricoes);
+  } catch (err) {
+    $('#erroSorteio').textContent = err.message;
+    return;
+  }
+
+  // Animação divertida
+  $('#sorteando').hidden = false;
+  confete(40);
+  // Troca a frase engraçada algumas vezes durante a animação
+  $('#fraseSorteando').textContent = frase(HUMOR.sorteando);
+  const trocaFrase = setInterval(() => { $('#fraseSorteando').textContent = frase(HUMOR.sorteando); }, 800);
+  await esperar(reduzirMovimento ? 600 : 2400);
+  clearInterval(trocaFrase);
+
+  // Guarda os pares em ordem de cadastro (a ordem do ciclo não fica visível)
+  const ordem = new Map(ids.map((id, i) => [id, i]));
+  resultado.pares.sort((x, y) => ordem.get(x.de) - ordem.get(y.de));
+  estado.sorteio = { pares: resultado.pares, criadoEm: new Date().toISOString(), enviados: {} };
+  salvar();
+
+  $('#sorteando').hidden = true;
+  renderTudo();
+  confete(120);
+  $('#secResultado').scrollIntoView({ behavior: 'smooth', block: 'start' });
+  toast(HUMOR.sorteioConcluido, 3500);
+  await esperar(reduzirMovimento ? 300 : 1200);
+  oferecerBackup();
+});
+
+/* =========================================================
+   AÇÕES NOS CARDS: copiar, WhatsApp, link, marcar enviado
+   ========================================================= */
+function marcarEnviado(id, valor) {
+  if (valor) estado.sorteio.enviados[id] = true;
+  else delete estado.sorteio.enviados[id];
+  salvar();
+}
+
+$('#listaCards').addEventListener('click', async e => {
+  const alvo = e.target.closest('[data-acao]');
+  if (!alvo) return;
+  const id = alvo.closest('.card-envio').dataset.id;
+  const pessoa = mensagensPorPessoa().find(p => p.id === id);
+  if (!pessoa) return;
+
+  switch (alvo.dataset.acao) {
+    case 'copiar':
+      toast(await copiarTexto(pessoa.mensagem) ? `📋 Mensagem de ${pessoa.nome} copiada!` : 'Não consegui copiar 😕');
+      break;
+    case 'marcar':
+      marcarEnviado(id, !estado.sorteio.enviados[id]);
+      renderResultado();
+      break;
+    // 'whats' é um link normal: abre o WhatsApp numa nova aba/app
+  }
+});
+
+/* =========================================================
+   ENVIO SEMI-AUTOMÁTICO EM SEQUÊNCIA
+   ========================================================= */
+const fila = { atual: null, aguardando: false, saiu: false };
+
+function proximoPendente() {
+  return estado.participantes.find(p => !estado.sorteio.enviados[p.id] && p.id !== fila.atual) || null;
+}
+
+function abrirWhatsAppDe(id) {
+  const p = mensagensPorPessoa().find(x => x.id === id);
+  if (!p) return;
+  fila.atual = id;
+  fila.aguardando = true;
+  fila.saiu = false;
+  proximoDestacado = id;
+  $('#barraProximo').hidden = true;
+  renderResultado();
+  window.open(linkWhatsApp(p.telefone, p.mensagem), '_blank', 'noopener');
+}
+
+function iniciarSequencia() {
+  fila.atual = null;
+  const p = proximoPendente();
+  if (!p) { toast('🎉 Todo mundo já recebeu!'); return; }
+  abrirWhatsAppDe(p.id);
+}
+
+// Quando o organizador volta do WhatsApp para o site
+function aoVoltar() {
+  if (!fila.aguardando || !fila.saiu || !estado.sorteio) return;
+  fila.aguardando = false;
+  const anterior = estado.participantes.find(p => p.id === fila.atual);
+  if (anterior) marcarEnviado(anterior.id, true);
+
+  const prox = proximoPendente();
+  fila.atual = null;
+  proximoDestacado = prox ? prox.id : null;
+  renderResultado();
+
+  const barra = $('#barraProximo');
+  barra.hidden = false;
+  if (prox) {
+    $('#barraTexto').innerHTML = `✅ ${escapar(anterior ? anterior.nome : '')} marcado(a) como enviado. Próximo da fila: <strong>${escapar(prox.nome)}</strong>`;
+    $('#btnProximo').hidden = false;
+    $('#btnPausar').textContent = 'Pausar';
+    const card = document.querySelector(`.card-envio[data-id="${prox.id}"]`);
+    if (card) card.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  } else {
+    $('#barraTexto').innerHTML = HUMOR.todosEnviados;
+    $('#btnProximo').hidden = true;
+    $('#btnPausar').textContent = 'Fechar';
+    confete(100);
+  }
+}
+
+document.addEventListener('visibilitychange', () => {
+  if (document.hidden) fila.saiu = true;
+  else setTimeout(aoVoltar, 300);
+});
+window.addEventListener('blur', () => { if (fila.aguardando) fila.saiu = true; });
+window.addEventListener('focus', () => setTimeout(aoVoltar, 300));
+
+$('#btnSequencia').addEventListener('click', iniciarSequencia);
+$('#btnProximo').addEventListener('click', () => { if (proximoDestacado) abrirWhatsAppDe(proximoDestacado); });
+$('#btnPausar').addEventListener('click', () => {
+  $('#barraProximo').hidden = true;
+  fila.aguardando = false;
+  proximoDestacado = null;
+  renderResultado();
+});
+
+/* =========================================================
+   RESULTADO COMPLETO (spoiler) E NOVO SORTEIO
+   ========================================================= */
+$('#btnSpoiler').addEventListener('click', async () => {
+  const ok = await confirmar('Estragar a surpresa? 🙈',
+    'Você vai ver <strong>quem tirou quem</strong>. Se você também participa, não tem volta!',
+    { ok: 'Mostrar mesmo assim', perigo: true });
+  if (!ok) return;
+  const nomePorId = Object.fromEntries(estado.participantes.map(p => [p.id, p.nome]));
+  $('#listaSpoiler').innerHTML = estado.sorteio.pares
+    .map(par => `<li>🎅 <strong>${escapar(nomePorId[par.de])}</strong> tirou 🎁 <strong>${escapar(nomePorId[par.para])}</strong></li>`).join('');
+  $('#areaSpoiler').hidden = false;
+  $('#btnSpoiler').hidden = true;
+});
+
+$('#btnEsconderSpoiler').addEventListener('click', () => {
+  $('#listaSpoiler').innerHTML = '';
+  $('#areaSpoiler').hidden = true;
+  $('#btnSpoiler').hidden = false;
+});
+
+$('#btnNovoSorteio').addEventListener('click', async () => {
+  const ok = await confirmar('Fazer um novo sorteio?',
+    'O sorteio atual será apagado e a lista de participantes será destravada. <br><br>⚠️ Os links que já foram enviados continuam mostrando o resultado <strong>antigo</strong> — avise todo mundo para ignorá-los.',
+    { ok: 'Sim, apagar sorteio', perigo: true });
+  if (!ok) return;
+  estado.sorteio = null;
+  proximoDestacado = null;
+  fila.aguardando = false;
+  $('#barraProximo').hidden = true;
+  $('#btnEsconderSpoiler').click();
+  salvar();
+  renderTudo();
+  $('#secSortear').scrollIntoView({ behavior: 'smooth' });
+  toast('🔄 Pronto para um novo sorteio');
+});
+
+/* =========================================================
+   BACKUP (sem senha)
+   O arquivo é embaralhado com a mesma ofuscação dos links: os nomes não ficam
+   legíveis se alguém abrir o arquivo, e o site restaura sem pedir senha.
+   Backups antigos (com senha) continuam podendo ser restaurados.
+   ========================================================= */
+const ITERACOES = 250000;
+const deB64 = txt => Uint8Array.from(atob(txt), c => c.charCodeAt(0));
+
+async function derivarChave(senha, sal) {
+  const base = await crypto.subtle.importKey('raw', new TextEncoder().encode(senha), 'PBKDF2', false, ['deriveKey']);
+  return crypto.subtle.deriveKey(
+    { name: 'PBKDF2', salt: sal, iterations: ITERACOES, hash: 'SHA-256' },
+    base, { name: 'AES-GCM', length: 256 }, false, ['encrypt', 'decrypt']
+  );
+}
+
+function nomeArquivoBackup() {
+  const d = estado.sorteio ? new Date(estado.sorteio.criadoEm) : new Date();
+  const dia = isNaN(d) ? '' : `-${d.toLocaleDateString('pt-BR').replace(/\//g, '-')}`;
+  return `backup-amigo-secreto-${ANO}${dia}.json`;
+}
+
+function gerarArquivoBackup() {
+  const pacote = {
+    app: 'amigo-secreto-aureliano', versao: 2, criadoEm: new Date().toISOString(),
+    dados: ofuscar(estado, inteiroAleatorio(256))
+  };
+  return new File([JSON.stringify(pacote)], nomeArquivoBackup(), { type: 'application/json' });
+}
+
+// No celular abre a tela de compartilhar (Drive, WhatsApp, e-mail…); no computador baixa o arquivo.
+// Precisa ser chamada a partir de um toque/clique do usuário.
+async function salvarBackup() {
+  const arquivo = gerarArquivoBackup();
+  try {
+    if (navigator.canShare && navigator.canShare({ files: [arquivo] })) {
+      await navigator.share({ files: [arquivo], title: 'Backup do Amigo Secreto', text: 'Backup do sorteio do Amigo Secreto — guarde, não abra.' });
+    } else {
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(arquivo);
+      a.download = arquivo.name;
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+    }
+    if (estado.sorteio) { estado.sorteio.backupEm = new Date().toISOString(); salvar(); renderResultado(); }
+    toast('💾 Backup salvo! Guarde esse arquivo num lugar seguro.');
+    return true;
+  } catch (err) {
+    if (err && err.name === 'AbortError') toast('Backup não salvo. Use o botão "💾 Salvar backup" quando puder.', 3500);
+    else toast('Não consegui salvar o backup 😕');
+    return false;
+  }
+}
+
+// Logo depois do sorteio: oferece o backup automaticamente
+async function oferecerBackup() {
+  const ok = await abrirModal({
+    titulo: '💾 Guarde o backup do sorteio',
+    html: `<p>Se você trocar de celular ou limpar o navegador, é com esse arquivo que dá para reenviar a mensagem de quem perder o link.</p>
+      <p class="dica">No celular, escolha <strong>Google Drive</strong> ou mande para o <strong>seu próprio WhatsApp</strong>. Os nomes ficam embaralhados no arquivo: dá para guardar sem estragar a surpresa.</p>`,
+    ok: '💾 Salvar backup agora',
+    cancelar: 'Depois'
+  });
+  if (ok) await salvarBackup();
+}
+
+$('#btnExportar').addEventListener('click', salvarBackup);
+
+$('#inBackup').addEventListener('change', async e => {
+  const arquivo = e.target.files[0];
+  e.target.value = '';
+  if (!arquivo) return;
+  let pacote;
+  try {
+    pacote = JSON.parse(await arquivo.text());
+    if (pacote.app !== 'amigo-secreto-aureliano') throw new Error();
+  } catch (err) { toast('❌ Esse arquivo não é um backup deste site.'); return; }
+
+  let dados;
+  try {
+    if (pacote.versao === 1) {
+      // Backup antigo, protegido por senha
+      if (!crypto.subtle) { toast('⚠️ Abra o site publicado (https) para restaurar este backup.'); return; }
+      const r = await abrirModal({
+        titulo: '♻️ Restaurar backup antigo',
+        html: `<p class="dica">Este backup foi feito com senha.</p>
+          <div class="campo"><label for="mSenhaR">Senha do backup</label><input type="password" id="mSenhaR" name="senha" autocomplete="current-password"></div>`,
+        ok: 'Restaurar',
+        validar: d => !d.senha ? 'Digite a senha.' : null
+      });
+      if (!r) return;
+      const chave = await derivarChave(r.senha, deB64(pacote.kdf.sal));
+      const claro = await crypto.subtle.decrypt({ name: 'AES-GCM', iv: deB64(pacote.iv) }, chave, deB64(pacote.dados));
+      dados = JSON.parse(new TextDecoder().decode(claro));
+    } else {
+      if (!await confirmar('♻️ Restaurar backup?', 'Isso vai substituir os dados atuais deste navegador.', { ok: 'Restaurar' })) return;
+      dados = desofuscar(pacote.dados);
+    }
+    if (!dados || !Array.isArray(dados.participantes)) throw new Error();
+  } catch (err) {
+    toast(pacote.versao === 1 ? '❌ Senha errada ou arquivo danificado.' : '❌ Arquivo de backup danificado.');
+    return;
+  }
+
+  const base = estadoInicial();
+  estado = { ...base, ...dados, evento: { ...base.evento, ...(dados.evento || {}) } };
+  salvar();
+  Object.entries(camposEvento).forEach(([idCampo, chaveEv]) => { document.getElementById(idCampo).value = estado.evento[chaveEv] || ''; });
+  limparFormulario();
+  renderTudo();
+  toast('♻️ Backup restaurado!');
+  if (estado.sorteio) $('#secResultado').scrollIntoView({ behavior: 'smooth' });
+});
+
+/* =========================================================
+   MODAL GENÉRICO (substitui confirm/prompt, mais bonito e acessível)
+   ========================================================= */
+function abrirModal({ titulo, html, ok = 'Confirmar', cancelar = 'Cancelar', perigo = false, validar = null }) {
+  return new Promise(resolve => {
+    const modal = $('#modal'), form = $('#modalForm');
+    const anterior = document.activeElement;
+    $('#modalTitulo').textContent = titulo;
+    $('#modalCorpo').innerHTML = html;
+    $('#modalErro').textContent = '';
+    $('#modalOk').textContent = ok;
+    $('#modalOk').className = perigo ? 'btn' : 'btn verde';
+    $('#modalCancelar').textContent = cancelar;
+    modal.hidden = false;
+    (form.querySelector('input') || $('#modalOk')).focus();
+
+    function fechar(valor) {
+      modal.hidden = true;
+      form.onsubmit = null;
+      modal.onkeydown = null;
+      modal.onclick = null;
+      $('#modalCorpo').innerHTML = '';
+      if (anterior && anterior.focus) anterior.focus();
+      resolve(valor);
+    }
+    form.onsubmit = ev => {
+      ev.preventDefault();
+      const dados = Object.fromEntries(new FormData(form));
+      const erro = validar && validar(dados);
+      if (erro) { $('#modalErro').textContent = erro; return; }
+      fechar(dados);
+    };
+    $('#modalCancelar').onclick = () => fechar(null);
+    modal.onkeydown = ev => { if (ev.key === 'Escape') fechar(null); };
+    modal.onclick = ev => { if (ev.target === modal) fechar(null); };
+  });
+}
+
+const confirmar = (titulo, texto, opcoes = {}) =>
+  abrirModal({ titulo, html: `<p>${texto}</p>`, ...opcoes }).then(r => r !== null);
+
+/* =========================================================
+   CONFETE
+   ========================================================= */
+function confete(quantidade = 80) {
+  if (reduzirMovimento) quantidade = Math.min(quantidade, 15);
+  const cores = ['#b3202a', '#d4a24c', '#f3d58a', '#2e7d5b', '#fff8ec', '#e2484f'];
+  const camada = document.createElement('div');
+  camada.className = 'camada-confete';
+  camada.setAttribute('aria-hidden', 'true');
+  for (let i = 0; i < quantidade; i++) {
+    const s = document.createElement('span');
+    s.style.setProperty('--x', `${inteiroAleatorio(100)}vw`);
+    s.style.setProperty('--dx', `${inteiroAleatorio(200) - 100}px`);
+    s.style.setProperty('--c', cores[inteiroAleatorio(cores.length)]);
+    s.style.setProperty('--d', `${2 + inteiroAleatorio(20) / 10}s`);
+    s.style.setProperty('--atraso', `${inteiroAleatorio(8) / 10}s`);
+    s.style.setProperty('--r', `${inteiroAleatorio(1080)}deg`);
+    camada.appendChild(s);
+  }
+  document.body.appendChild(camada);
+  setTimeout(() => camada.remove(), 5500);
+}
+
+/* =========================================================
+   NEVE (canvas leve, com botão para desligar)
+   ========================================================= */
+const neve = { ativa: false, flocos: [], raf: null, ctx: null, w: 0, h: 0 };
+
+function redimensionarNeve() {
+  const c = $('#neve'), dpr = Math.min(window.devicePixelRatio || 1, 2);
+  neve.w = window.innerWidth; neve.h = window.innerHeight;
+  c.width = neve.w * dpr; c.height = neve.h * dpr;
+  neve.ctx = c.getContext('2d');
+  neve.ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  const qtd = Math.round(Math.min(90, neve.w / 12));
+  neve.flocos = Array.from({ length: qtd }, () => criarFloco(true));
+}
+
+function criarFloco(qualquerAltura) {
+  return {
+    x: Math.random() * neve.w,  // Math.random() aqui é só decoração (nada a ver com o sorteio)
+    y: qualquerAltura ? Math.random() * neve.h : -10,
+    r: 1 + Math.random() * 2.6,
+    v: .3 + Math.random() * .9,
+    o: Math.random() * Math.PI * 2,
+    a: .35 + Math.random() * .5
+  };
+}
+
+function animarNeve() {
+  const { ctx, w, h } = neve;
+  ctx.clearRect(0, 0, w, h);
+  for (const f of neve.flocos) {
+    f.y += f.v;
+    f.o += .01;
+    f.x += Math.sin(f.o) * .35;
+    if (f.y > h + 5) Object.assign(f, criarFloco(false));
+    ctx.beginPath();
+    ctx.arc(f.x, f.y, f.r, 0, Math.PI * 2);
+    ctx.fillStyle = `rgba(255,255,255,${f.a})`;
+    ctx.fill();
+  }
+  neve.raf = requestAnimationFrame(animarNeve);
+}
+
+function ligarNeve(ligar) {
+  neve.ativa = ligar;
+  localStorage.setItem(CHAVE_NEVE, ligar ? '1' : '0');
+  const btn = $('#btnNeve');
+  btn.setAttribute('aria-pressed', String(ligar));
+  btn.setAttribute('aria-label', ligar ? 'Desligar a neve' : 'Ligar a neve');
+  cancelAnimationFrame(neve.raf);
+  if (ligar) { redimensionarNeve(); animarNeve(); }
+  else if (neve.ctx) neve.ctx.clearRect(0, 0, neve.w, neve.h);
+}
+
+$('#btnNeve').addEventListener('click', () => ligarNeve(!neve.ativa));
+window.addEventListener('resize', () => { if (neve.ativa) redimensionarNeve(); });
+document.addEventListener('visibilitychange', () => {
+  if (!neve.ativa) return;
+  if (document.hidden) cancelAnimationFrame(neve.raf); else animarNeve();
+});
+
+/* =========================================================
+   TELA DE REVELAÇÃO (quando alguém abre o link secreto)
+   ========================================================= */
+function mostrarRevelacao(codigo) {
+  $('#app').hidden = true;
+  $('#telaRevelacao').hidden = false;
+  document.title = '🎁 Seu Amigo Secreto · Família Aureliano';
+
+  let dados = null;
+  try {
+    dados = desofuscar(codigo);
+    if (!dados || typeof dados.n !== 'string' || typeof dados.a !== 'string') throw new Error();
+  } catch (e) {
+    $('#revelacaoOk').hidden = true;
+    $('#revelacaoErro').hidden = false;
+    return;
+  }
+
+  // textContent: o conteúdo do link nunca vira HTML
+  $('#revOla').textContent = `Olá, ${dados.n}! 🎅`;
+  $('#revAmigo').textContent = dados.a;
+  $('#revInstrucao').textContent = `Toque para descobrir quem você tirou. ${frase(HUMOR.antesDeAbrir)}`;
+
+  // Dados do evento
+  const itens = [];
+  if (dados.d) itens.push(['📅', 'Revelação', dados.d]);
+  if (dados.l) itens.push(['📍', 'Local', dados.l]);
+  if (dados.v) itens.push(['💰', 'Valor sugerido', dados.v]);
+  const ulEv = $('#revEvento');
+  ulEv.innerHTML = '';
+  itens.forEach(([icone, rotulo, valor]) => {
+    const li = document.createElement('li');
+    li.innerHTML = `<span aria-hidden="true">${icone}</span><span><strong></strong><br><span></span></span>`;
+    li.querySelector('strong').textContent = rotulo;
+    li.querySelector('span span').textContent = valor;
+    ulEv.appendChild(li);
+  });
+  $('#revEventoBox').hidden = !itens.length;
+
+  // Regras (mesmas da mensagem, sem a formatação do WhatsApp)
+  const ol = $('#revRegras');
+  ol.innerHTML = '';
+  montarRegras({ data: dados.d, local: dados.l, valor: dados.v }, false).forEach((r, i) => {
+    const li = document.createElement('li');
+    li.textContent = `${NUMEROS[i] || '•'} ${r}`;
+    ol.appendChild(li);
+  });
+
+  // Abrir o presente
+  const presente = $('#btnPresente');
+  presente.addEventListener('click', async () => {
+    if (presente.classList.contains('aberto') || presente.dataset.perguntando) return;
+
+    // Confirmação: evita que outra pessoa (ou o organizador) veja o resultado sem querer
+    presente.dataset.perguntando = '1';
+    const ehDono = await confirmar(
+      'Só para conferir… 🕵️',
+      `Este link é de <strong>${escapar(dados.n)}</strong>.<br>É você mesmo?<br><br><small>Se não for, não abra: o amigo secreto de ${escapar(dados.n)} vai aparecer na tela.</small>`,
+      { ok: `Sim, sou ${dados.n}`, cancelar: 'Não sou eu' }
+    );
+    delete presente.dataset.perguntando;
+    if (!ehDono) {
+      $('#revInstrucao').textContent = frase(HUMOR.naoSouEu, { nome: dados.n });
+      return;
+    }
+
+    presente.classList.add('aberto');
+    presente.setAttribute('aria-label', 'Presente aberto');
+    $('#revInstrucao').textContent = 'Tcharam! 🎉';
+    const res = $('#resultadoAmigo');
+    res.hidden = false;
+    requestAnimationFrame(() => requestAnimationFrame(() => res.classList.add('mostrar')));
+    setTimeout(() => confete(110), reduzirMovimento ? 0 : 600);
+
+    // Provocação oficial + termômetro da fofoca
+    setTimeout(() => {
+      $('#revProvocacaoBox').hidden = false;
+      mostrarProvocacao();
+      const chance = 60 + inteiroAleatorio(40); // 60% a 99%: ninguém aqui é santo
+      $('#revTermometroTexto').innerHTML = `Chance de você contar para alguém antes da revelação: <strong>${chance}%</strong>`;
+      $('#revTermometro').setAttribute('aria-valuenow', chance);
+      requestAnimationFrame(() => { $('#revTermometro').firstElementChild.style.width = `${chance}%`; });
+      $('#revTermometroComentario').textContent = HUMOR.termometro.find(([limite]) => chance < limite)[1];
+    }, reduzirMovimento ? 0 : 1300);
+  });
+
+  function mostrarProvocacao() {
+    const el = $('#revProvocacao');
+    el.textContent = frase(HUMOR.provocacoes, { amigo: dados.a, nome: dados.n });
+    el.classList.remove('trocar'); void el.offsetWidth; el.classList.add('trocar');
+  }
+  $('#btnOutraProvocacao').addEventListener('click', mostrarProvocacao);
+
+  // Esconder o nome se alguém estiver espiando
+  $('#btnOcultarNome').addEventListener('click', e => {
+    const nome = $('#revAmigo');
+    const esconder = !nome.classList.contains('escondido');
+    nome.classList.toggle('escondido', esconder);
+    e.currentTarget.setAttribute('aria-pressed', String(esconder));
+    e.currentTarget.textContent = esconder ? '👀 Mostrar o nome de novo' : '🙈 Esconder o nome (tem alguém olhando?)';
+  });
+}
+
+/* =========================================================
+   INICIALIZAÇÃO
+   ========================================================= */
+function iniciar() {
+  // Neve: ligada por padrão, exceto para quem prefere menos movimento
+  const prefNeve = localStorage.getItem(CHAVE_NEVE);
+  ligarNeve(prefNeve === null ? !reduzirMovimento : prefNeve === '1');
+
+  // Link secreto? Mostra a tela de revelação em vez do painel do organizador
+  if (location.hash.startsWith('#r=')) {
+    mostrarRevelacao(location.hash.slice(3));
+    return;
+  }
+
+  const local = abertoLocalmente();
+  $('#urlAtual').textContent = location.origin + location.pathname;
+  $('#urlAutomatica').hidden = local;
+  $('#blocoUrl').hidden = !local;
+  $('#avisoArquivo').hidden = location.protocol !== 'file:';
+  renderTudo();
+
+  // Fofoca do dia (troca a cada clique)
+  const mostrarFofoca = () => {
+    const el = $('#textoFofoca');
+    el.textContent = frase(HUMOR.fofocas);
+    el.classList.remove('trocar'); void el.offsetWidth; el.classList.add('trocar');
+  };
+  mostrarFofoca();
+  $('#btnOutraFofoca').addEventListener('click', mostrarFofoca);
+
+  // Atalho: abrir o site com ?teste roda o teste de 10.000 sorteios no console
+  if (new URLSearchParams(location.search).has('teste')) testarSorteio(10000);
+}
+
+// Se alguém trocar o #r= sem recarregar, recarrega para mostrar a tela certa
+window.addEventListener('hashchange', () => location.reload());
+
+iniciar();
+</script>
+</body>
+</html>
