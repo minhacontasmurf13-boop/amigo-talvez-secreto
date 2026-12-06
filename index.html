@@ -489,6 +489,8 @@ details.expansivel[open] { padding-bottom: 12px; }
   font-size: clamp(2.2rem, 11vw, 3.4rem); color: var(--vermelho); margin: 4px 0;
   word-break: break-word;
 }
+.opcoes-backup { display: grid; gap: 8px; margin: 12px 0 4px; }
+.opcoes-backup .dica { margin: -2px 0 6px; }
 .aviso-troca { margin: 10px 0 0; padding: 8px 10px; background: #fde8e8; border: 1px solid var(--vermelho); border-radius: 10px; font-size: .9rem; text-align: left; }
 .nome-amigo.escondido { filter: blur(14px); user-select: none; }
 
@@ -710,9 +712,12 @@ details.expansivel[open] { padding-bottom: 12px; }
     <!-- 6. BACKUP -->
     <section class="cartao verde" aria-labelledby="tBackup">
       <h2 id="tBackup"><span aria-hidden="true">♻️</span> Restaurar backup</h2>
-      <p class="dica">Abra o arquivo de backup para reenviar a mensagem de quem perdeu — sem ver o resultado.</p>
-      <label class="btn sec bloco" for="inBackup" style="color:var(--verde)">📂 Escolher arquivo de backup</label>
-      <input type="file" id="inBackup" accept="application/json,.json" class="sr-only">
+      <p class="dica">Trocou de celular ou limpou o navegador? Cole o código do backup (aquele que você mandou para o seu WhatsApp) para reenviar a mensagem de quem perdeu, sem ver o resultado.</p>
+      <div class="linha-botoes">
+        <button type="button" class="btn verde" id="btnColarBackup">📋 Colar código do backup</button>
+        <label class="btn sec" for="inBackup" style="color:var(--verde)">📂 Escolher arquivo</label>
+      </div>
+      <input type="file" id="inBackup" accept=".txt,.json,text/plain,application/json" class="sr-only">
     </section>
   </main>
 </div>
@@ -1560,7 +1565,7 @@ $('#btnSortear').addEventListener('click', async () => {
   $('#secResultado').scrollIntoView({ behavior: 'smooth', block: 'start' });
   toast(HUMOR.sorteioConcluido, 3500);
   await esperar(reduzirMovimento ? 300 : 1200);
-  oferecerBackup();
+  salvarBackup(true);
 });
 
 /* =========================================================
@@ -1717,95 +1722,136 @@ async function derivarChave(senha, sal) {
   );
 }
 
+// Código do backup: uma linha de texto que dá para mandar pelo WhatsApp, copiar
+// ou salvar em arquivo. Funciona em qualquer celular, sem senha.
+const PREFIXO_BACKUP = 'AS26:';
+
+function textoBackup() {
+  return `🎁 *Backup do Amigo Secreto ${ANO}*. Guarde e NÃO apague.\n` +
+    `Para restaurar: abra o site, toque em "📋 Colar código do backup" e cole esta mensagem inteira.\n\n` +
+    PREFIXO_BACKUP + ofuscar(estado, inteiroAleatorio(256));
+}
+
+// Lê um backup colado ou de arquivo (código novo, arquivo .json novo ou antigo com senha)
+function lerBackup(texto) {
+  const m = String(texto).match(/AS26:([A-Za-z0-9_-]+)/);
+  if (m) return { versao: 2, dados: desofuscar(m[1]) };
+  const pacote = JSON.parse(texto);
+  if (pacote.app !== 'amigo-secreto-aureliano') throw new Error('não é backup');
+  if (pacote.versao === 1) return { versao: 1, pacote };
+  return { versao: 2, dados: desofuscar(pacote.dados) };
+}
+
+function marcarBackupFeito() {
+  if (!estado.sorteio) return;
+  estado.sorteio.backupEm = new Date().toISOString();
+  salvar();
+  renderResultado();
+}
+
 function nomeArquivoBackup() {
   const d = estado.sorteio ? new Date(estado.sorteio.criadoEm) : new Date();
   const dia = isNaN(d) ? '' : `-${d.toLocaleDateString('pt-BR').replace(/\//g, '-')}`;
-  return `backup-amigo-secreto-${ANO}${dia}.json`;
+  return `backup-amigo-secreto-${ANO}${dia}.txt`;
 }
 
-function gerarArquivoBackup() {
-  const pacote = {
-    app: 'amigo-secreto-aureliano', versao: 2, criadoEm: new Date().toISOString(),
-    dados: ofuscar(estado, inteiroAleatorio(256))
-  };
-  return new File([JSON.stringify(pacote)], nomeArquivoBackup(), { type: 'application/json' });
+function baixarArquivo(arquivo) {
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(arquivo);
+  a.download = arquivo.name;
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+  setTimeout(() => URL.revokeObjectURL(a.href), 4000);
 }
 
-// No celular abre a tela de compartilhar (Drive, WhatsApp, e-mail…); no computador baixa o arquivo.
-// Precisa ser chamada a partir de um toque/clique do usuário.
-async function salvarBackup() {
-  const arquivo = gerarArquivoBackup();
+// Salva como arquivo .txt (tipo aceito pelo compartilhamento de Android e iPhone);
+// se o celular não deixar compartilhar, baixa o arquivo.
+async function salvarArquivoBackup() {
+  const arquivo = new File([textoBackup()], nomeArquivoBackup(), { type: 'text/plain' });
   try {
     if (navigator.canShare && navigator.canShare({ files: [arquivo] })) {
-      await navigator.share({ files: [arquivo], title: 'Backup do Amigo Secreto', text: 'Backup do sorteio do Amigo Secreto — guarde, não abra.' });
+      await navigator.share({ files: [arquivo], title: 'Backup do Amigo Secreto' });
     } else {
-      const a = document.createElement('a');
-      a.href = URL.createObjectURL(arquivo);
-      a.download = arquivo.name;
-      document.body.appendChild(a);
-      a.click();
-      a.remove();
-      setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+      baixarArquivo(arquivo);
     }
-    if (estado.sorteio) { estado.sorteio.backupEm = new Date().toISOString(); salvar(); renderResultado(); }
-    toast('💾 Backup salvo! Guarde esse arquivo num lugar seguro.');
     return true;
   } catch (err) {
-    if (err && err.name === 'AbortError') toast('Backup não salvo. Use o botão "💾 Salvar backup" quando puder.', 3500);
-    else toast('Não consegui salvar o backup 😕');
-    return false;
+    if (err && err.name === 'AbortError') return false; // a pessoa fechou a tela de compartilhar
+    try { baixarArquivo(arquivo); return true; } catch (e2) { return false; }
   }
 }
 
-// Logo depois do sorteio: oferece o backup automaticamente
-async function oferecerBackup() {
-  const ok = await abrirModal({
+// Janela de backup: três jeitos de guardar, do mais fácil ao mais técnico
+function salvarBackup(depoisDoSorteio = false) {
+  const promessa = abrirModal({
     titulo: '💾 Guarde o backup do sorteio',
-    html: `<p>Se você trocar de celular ou limpar o navegador, é com esse arquivo que dá para reenviar a mensagem de quem perder o link.</p>
-      <p class="dica">No celular, escolha <strong>Google Drive</strong> ou mande para o <strong>seu próprio WhatsApp</strong>. Os nomes ficam embaralhados no arquivo: dá para guardar sem estragar a surpresa.</p>`,
-    ok: '💾 Salvar backup agora',
+    html: `<p>${depoisDoSorteio ? 'Sorteio feito! Agora guarde o backup. ' : ''}Se você trocar de celular ou limpar o navegador, é com ele que dá para reenviar a mensagem de quem perder o link.</p>
+      <div class="opcoes-backup">
+        <button type="button" class="btn whats bloco" data-backup="whats">📲 Mandar para o meu WhatsApp</button>
+        <p class="dica">Abre o WhatsApp: escolha a conversa <strong>com você mesmo</strong> e envie. (Mais fácil!)</p>
+        <button type="button" class="btn sec bloco" data-backup="copiar">📋 Copiar código do backup</button>
+        <button type="button" class="btn sec bloco" data-backup="arquivo">📁 Salvar como arquivo</button>
+      </div>
+      <p class="dica" id="backupFeedback" role="status"></p>
+      <p class="dica">🔒 Os nomes ficam embaralhados: dá para guardar sem estragar a surpresa. Só não mande em grupo.</p>`,
+    ok: 'Pronto',
     cancelar: 'Depois'
   });
-  if (ok) await salvarBackup();
+
+  $('#modalCorpo').onclick = async ev => {
+    const botao = ev.target.closest('[data-backup]');
+    if (!botao) return;
+    const feedback = $('#backupFeedback');
+    if (botao.dataset.backup === 'whats') {
+      window.open(`https://wa.me/?text=${encodeURIComponent(textoBackup())}`, '_blank', 'noopener');
+      marcarBackupFeito();
+      feedback.textContent = '✅ Escolha a conversa com você mesmo no WhatsApp e envie. Depois volte aqui e toque em "Pronto".';
+    } else if (botao.dataset.backup === 'copiar') {
+      if (await copiarTexto(textoBackup())) {
+        marcarBackupFeito();
+        feedback.textContent = '✅ Código copiado! Cole no WhatsApp (conversa com você mesmo), no e-mail ou nas notas do celular.';
+      } else {
+        feedback.textContent = '😕 Não consegui copiar. Tente "Mandar para o meu WhatsApp".';
+      }
+    } else if (botao.dataset.backup === 'arquivo') {
+      if (await salvarArquivoBackup()) {
+        marcarBackupFeito();
+        feedback.textContent = '✅ Arquivo salvo! Confira na pasta Downloads ou onde você escolheu.';
+      } else {
+        feedback.textContent = 'Arquivo não salvo. Tente "Mandar para o meu WhatsApp".';
+      }
+    }
+  };
+
+  return promessa.then(r => { $('#modalCorpo').onclick = null; return r; });
 }
 
-$('#btnExportar').addEventListener('click', salvarBackup);
+$('#btnExportar').addEventListener('click', () => salvarBackup(false));
 
-$('#inBackup').addEventListener('change', async e => {
-  const arquivo = e.target.files[0];
-  e.target.value = '';
-  if (!arquivo) return;
-  let pacote;
-  try {
-    pacote = JSON.parse(await arquivo.text());
-    if (pacote.app !== 'amigo-secreto-aureliano') throw new Error();
-  } catch (err) { toast('❌ Esse arquivo não é um backup deste site.'); return; }
-
-  let dados;
-  try {
-    if (pacote.versao === 1) {
-      // Backup antigo, protegido por senha
-      if (!crypto.subtle) { toast('⚠️ Abra o site publicado (https) para restaurar este backup.'); return; }
-      const r = await abrirModal({
-        titulo: '♻️ Restaurar backup antigo',
-        html: `<p class="dica">Este backup foi feito com senha.</p>
-          <div class="campo"><label for="mSenhaR">Senha do backup</label><input type="password" id="mSenhaR" name="senha" autocomplete="current-password"></div>`,
-        ok: 'Restaurar',
-        validar: d => !d.senha ? 'Digite a senha.' : null
-      });
-      if (!r) return;
-      const chave = await derivarChave(r.senha, deB64(pacote.kdf.sal));
-      const claro = await crypto.subtle.decrypt({ name: 'AES-GCM', iv: deB64(pacote.iv) }, chave, deB64(pacote.dados));
+// Restaura os dados lidos de um backup
+async function restaurarBackup(lido) {
+  let dados = lido.dados;
+  if (lido.versao === 1) {
+    // Backup antigo, protegido por senha
+    if (!crypto.subtle) { toast('⚠️ Abra o site publicado (https) para restaurar este backup.'); return; }
+    const r = await abrirModal({
+      titulo: '♻️ Restaurar backup antigo',
+      html: `<p class="dica">Este backup foi feito com senha.</p>
+        <div class="campo"><label for="mSenhaR">Senha do backup</label><input type="password" id="mSenhaR" name="senha" autocomplete="current-password"></div>`,
+      ok: 'Restaurar',
+      validar: d => !d.senha ? 'Digite a senha.' : null
+    });
+    if (!r) return;
+    try {
+      const chave = await derivarChave(r.senha, deB64(lido.pacote.kdf.sal));
+      const claro = await crypto.subtle.decrypt({ name: 'AES-GCM', iv: deB64(lido.pacote.iv) }, chave, deB64(lido.pacote.dados));
       dados = JSON.parse(new TextDecoder().decode(claro));
-    } else {
-      if (!await confirmar('♻️ Restaurar backup?', 'Isso vai substituir os dados atuais deste navegador.', { ok: 'Restaurar' })) return;
-      dados = desofuscar(pacote.dados);
-    }
-    if (!dados || !Array.isArray(dados.participantes)) throw new Error();
-  } catch (err) {
-    toast(pacote.versao === 1 ? '❌ Senha errada ou arquivo danificado.' : '❌ Arquivo de backup danificado.');
+    } catch (err) { toast('❌ Senha errada ou arquivo danificado.'); return; }
+  } else if (!await confirmar('♻️ Restaurar backup?', 'Isso vai substituir os dados atuais deste navegador.', { ok: 'Restaurar' })) {
     return;
   }
+  if (!dados || !Array.isArray(dados.participantes)) { toast('❌ Backup danificado.'); return; }
 
   const base = estadoInicial();
   estado = { ...base, ...dados, evento: { ...base.evento, ...(dados.evento || {}) } };
@@ -1815,6 +1861,33 @@ $('#inBackup').addEventListener('change', async e => {
   renderTudo();
   toast('♻️ Backup restaurado!');
   if (estado.sorteio) $('#secResultado').scrollIntoView({ behavior: 'smooth' });
+}
+
+// Restaurar colando o código (o jeito mais fácil no celular)
+$('#btnColarBackup').addEventListener('click', async () => {
+  let lido = null;
+  const r = await abrirModal({
+    titulo: '📋 Colar código do backup',
+    html: `<div class="campo"><label for="mCodigo">Cole aqui a mensagem do backup inteira</label>
+      <textarea id="mCodigo" name="codigo" placeholder="🎁 Backup do Amigo Secreto… AS26:…"></textarea></div>`,
+    ok: 'Continuar',
+    validar: d => {
+      try { lido = lerBackup(d.codigo || ''); return null; }
+      catch (err) { return 'Não encontrei um backup válido. Cole a mensagem inteira, incluindo a parte "AS26:…".'; }
+    }
+  });
+  if (r && lido) restaurarBackup(lido);
+});
+
+// Restaurar por arquivo (.txt novo ou .json antigo)
+$('#inBackup').addEventListener('change', async e => {
+  const arquivo = e.target.files[0];
+  e.target.value = '';
+  if (!arquivo) return;
+  let lido;
+  try { lido = lerBackup(await arquivo.text()); }
+  catch (err) { toast('❌ Esse arquivo não é um backup deste site.'); return; }
+  restaurarBackup(lido);
 });
 
 /* =========================================================
